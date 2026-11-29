@@ -8968,7 +8968,28 @@
       "transliteration": "Achim siksa-neun myeot sie haeyo?",
       "category": "Hotel",
       "generated_at": "2026-11-28T17:50:49.798202"
+    },
+    {
+      "english": "I’m so happy for you, really.",
+      "korean": "진짜 너한테 너무 기뻐.",
+      "transliteration": "Jinjjja neohan­te neomu gieoppa",
+      "category": "Emotions",
+      "generated_at": "2026-11-29T12:36:57.373646"
+    },
+    {
+      "english": "I’m proud of what you did.",
+      "korean": "네가 해낸 거, 정말 대단해요.",
+      "transliteration": "Nega haen geo, jeongmal daedanheyo",
+      "category": "Emotions",
+      "generated_at": "2026-11-29T12:36:57.373658"
+    },
+    {
+      "english": "I feel relieved now.",
+      "korean": "이제야 좀 안심돼요.",
+      "transliteration": "Ijeoya jom ansimdoeyo",
+      "category": "Emotions",
+      "generated_at": "2026-11-29T12:36:57.373660"
     }
   ],
-  "last_updated": "2026-11-28T17:50:49.798204"
+  "last_updated": "2026-11-29T12:36:57.373662"
 }
