@@ -8989,7 +8989,28 @@
       "transliteration": "Ijeoya jom ansimdoeyo",
       "category": "Emotions",
       "generated_at": "2026-11-29T12:36:57.373660"
+    },
+    {
+      "english": "I’m free this weekend, want to meet?",
+      "korean": "이번 주말에 시간 괜찮아요, 만날까요?",
+      "transliteration": "Ibeon jumale sigan gwaenchanayo, mannalkkayo",
+      "category": "Dating",
+      "generated_at": "2026-11-29T18:21:13.825212"
+    },
+    {
+      "english": "You look really cute today, by the way.",
+      "korean": "오늘 진짜 귀엽게 보이네요, 있잖아요.",
+      "transliteration": "Oneul jinjja gwieopge boineyo, itjannayo",
+      "category": "Dating",
+      "generated_at": "2026-11-29T18:21:13.825225"
+    },
+    {
+      "english": "Can I walk you home after this?",
+      "korean": "이것 끝나면 집까지 같이 갈까요?",
+      "transliteration": "Igeot kkeunamyeon jipkkaji gachi galkkayo",
+      "category": "Dating",
+      "generated_at": "2026-11-29T18:21:13.825226"
     }
   ],
-  "last_updated": "2026-11-29T12:36:57.373662"
+  "last_updated": "2026-11-29T18:21:13.825228"
 }
