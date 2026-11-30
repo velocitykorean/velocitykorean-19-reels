@@ -9052,7 +9052,28 @@
       "transliteration": "Nuna-ga akka jeonhwahaess-eo yo.",
       "category": "Family",
       "generated_at": "2026-11-30T14:29:16.560560"
+    },
+    {
+      "english": "I’ll be right back, just a moment.",
+      "korean": "잠깐만요, 금방 다녀올게요.",
+      "transliteration": "Jamkkanmanyo, geumbang danyeo-og-eoyo.",
+      "category": "Work",
+      "generated_at": "2026-11-30T22:57:44.667463"
+    },
+    {
+      "english": "Can you send me that file, please?",
+      "korean": "그 파일 좀 보내주실 수 있어요?",
+      "transliteration": "Geu pail jom bonae-ju-sil su isseoyo?",
+      "category": "Work",
+      "generated_at": "2026-11-30T22:57:44.667479"
+    },
+    {
+      "english": "I’m almost done with it.",
+      "korean": "이거 거의 다 끝났어요.",
+      "transliteration": "Igeo geochi da kkeunnasseoyo.",
+      "category": "Work",
+      "generated_at": "2026-11-30T22:57:44.667480"
     }
   ],
-  "last_updated": "2026-11-30T14:29:16.560562"
+  "last_updated": "2026-11-30T22:57:44.667483"
 }
