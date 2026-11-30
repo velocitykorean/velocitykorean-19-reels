@@ -9031,7 +9031,28 @@
       "transliteration": "Oneul bam e nun ol jido mollayo",
       "category": "Weather",
       "generated_at": "2026-11-30T03:40:28.025609"
+    },
+    {
+      "english": "How's your mom these days?",
+      "korean": "요즘 엄마는 괜찮아요?",
+      "transliteration": "Yojeum omma-neun gwaenchanh-a yo?",
+      "category": "Family",
+      "generated_at": "2026-11-30T14:29:16.560548"
+    },
+    {
+      "english": "I miss my dad a lot.",
+      "korean": "아빠가 많이 보고 싶어요.",
+      "transliteration": "Appa-ga mani bogo sipeo yo.",
+      "category": "Family",
+      "generated_at": "2026-11-30T14:29:16.560559"
+    },
+    {
+      "english": "Your sister called earlier.",
+      "korean": "누나가 아까 전화했어요.",
+      "transliteration": "Nuna-ga akka jeonhwahaess-eo yo.",
+      "category": "Family",
+      "generated_at": "2026-11-30T14:29:16.560560"
     }
   ],
-  "last_updated": "2026-11-30T03:40:28.025611"
+  "last_updated": "2026-11-30T14:29:16.560562"
 }
