@@ -9010,7 +9010,28 @@
       "transliteration": "Igeot kkeunamyeon jipkkaji gachi galkkayo",
       "category": "Dating",
       "generated_at": "2026-11-29T18:21:13.825226"
+    },
+    {
+      "english": "It’s raining right now, be careful.",
+      "korean": "지금 비 오니까 조심해요.",
+      "transliteration": "Jigeum bi onika jochimhaeyo",
+      "category": "Weather",
+      "generated_at": "2026-11-30T03:40:28.025596"
+    },
+    {
+      "english": "The sky looks cloudy today.",
+      "korean": "오늘 하늘이 흐려 보여요.",
+      "transliteration": "Oneul haneuri hu ryaobwa yo",
+      "category": "Weather",
+      "generated_at": "2026-11-30T03:40:28.025607"
+    },
+    {
+      "english": "It might snow tonight.",
+      "korean": "오늘 밤에 눈 올지도 몰라요.",
+      "transliteration": "Oneul bam e nun ol jido mollayo",
+      "category": "Weather",
+      "generated_at": "2026-11-30T03:40:28.025609"
     }
   ],
-  "last_updated": "2026-11-29T18:21:13.825228"
+  "last_updated": "2026-11-30T03:40:28.025611"
 }
