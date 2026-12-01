@@ -9094,7 +9094,28 @@
       "transliteration": "Dowajuseyo.",
       "category": "Apologizing",
       "generated_at": "2026-12-01T11:09:06.569655"
+    },
+    {
+      "english": "Turn left at the next corner.",
+      "korean": "다음 모퉁이에서 왼쪽으로 가세요.",
+      "transliteration": "Daneum mopungi-eseo oenjjok-euro gaseyo",
+      "category": "Directions",
+      "generated_at": "2026-12-01T21:59:15.158079"
+    },
+    {
+      "english": "Go straight until the light turns green.",
+      "korean": "불이 초록색이 될 때까지 쭉 가세요.",
+      "transliteration": "Buri choroksaek-i doel ttaekkaji jjuk gaseyo",
+      "category": "Directions",
+      "generated_at": "2026-12-01T21:59:15.158090"
+    },
+    {
+      "english": "Take the stairs instead of the elevator.",
+      "korean": "엘리베이터 말고 계단으로 가세요.",
+      "transliteration": "Ellibeiteo matgo gyedan-euro gaseyo",
+      "category": "Directions",
+      "generated_at": "2026-12-01T21:59:15.158092"
     }
   ],
-  "last_updated": "2026-12-01T11:09:06.569657"
+  "last_updated": "2026-12-01T21:59:15.158094"
 }
