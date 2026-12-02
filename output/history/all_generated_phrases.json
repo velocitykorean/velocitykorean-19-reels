@@ -9136,7 +9136,28 @@
       "transliteration": "Ganandan yeori haemeog-eumyeon gibun-i joayo",
       "category": "Hobbies",
       "generated_at": "2026-12-02T07:19:34.306490"
+    },
+    {
+      "english": "I wake up, then stretch a bit.",
+      "korean": "일어나서, 좀 스트레칭해요.",
+      "transliteration": "Ireonaseo, jom seuteurechinghaeyo",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-02T17:46:17.793678"
+    },
+    {
+      "english": "I check my phone, before getting up.",
+      "korean": "일어나기 전에, 폰부터 봐요.",
+      "transliteration": "Ireonagie jeone, ponbuteo bwayo",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-02T17:46:17.793690"
+    },
+    {
+      "english": "I wash my face, and brush my teeth.",
+      "korean": "세수하고, 양치해요.",
+      "transliteration": "Sesuhago, yangchihayo",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-02T17:46:17.793692"
     }
   ],
-  "last_updated": "2026-12-02T07:19:34.306492"
+  "last_updated": "2026-12-02T17:46:17.793693"
 }
