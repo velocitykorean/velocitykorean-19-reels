@@ -9115,7 +9115,28 @@
       "transliteration": "Ellibeiteo matgo gyedan-euro gaseyo",
       "category": "Directions",
       "generated_at": "2026-12-01T21:59:15.158092"
+    },
+    {
+      "english": "I like hiking on weekends, outdoorsy days.",
+      "korean": "주말엔 등산 가는 거 좋아해요.",
+      "transliteration": "Jumaleneungsan ganeun ge joahaeyo",
+      "category": "Hobbies",
+      "generated_at": "2026-12-02T07:19:34.306477"
+    },
+    {
+      "english": "I’m learning guitar, step by step.",
+      "korean": "기타 연습하고 있어요, 재미있어요.",
+      "transliteration": "Gita yeonseubhago isseoyo, jaemisseoyo",
+      "category": "Hobbies",
+      "generated_at": "2026-12-02T07:19:34.306489"
+    },
+    {
+      "english": "I cook simple meals, and it feels nice.",
+      "korean": "간단한 요리 해먹으면 기분이 좋아요.",
+      "transliteration": "Ganandan yeori haemeog-eumyeon gibun-i joayo",
+      "category": "Hobbies",
+      "generated_at": "2026-12-02T07:19:34.306490"
     }
   ],
-  "last_updated": "2026-12-01T21:59:15.158094"
+  "last_updated": "2026-12-02T07:19:34.306492"
 }
