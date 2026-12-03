@@ -9199,7 +9199,28 @@
       "transliteration": "Jeoneun ginae gabangman isseoyo.",
       "category": "Airport",
       "generated_at": "2026-12-03T12:07:36.642636"
+    },
+    {
+      "english": "What class do you have today?",
+      "korean": "오늘 무슨 수업 들어요?",
+      "transliteration": "Oneul museun sueop deureoyo",
+      "category": "School",
+      "generated_at": "2026-12-03T21:44:36.260536"
+    },
+    {
+      "english": "I have math first period.",
+      "korean": "저는 수학을 첫 시간에 해요.",
+      "transliteration": "Jeoneun suhak-eul cheot sigan-e hae-yo",
+      "category": "School",
+      "generated_at": "2026-12-03T21:44:36.260568"
+    },
+    {
+      "english": "Can you explain that again?",
+      "korean": "그거 다시 설명해 줄래요?",
+      "transliteration": "Geugeo dasi seolmyeonghae jul-laeyo",
+      "category": "School",
+      "generated_at": "2026-12-03T21:44:36.260570"
     }
   ],
-  "last_updated": "2026-12-03T12:07:36.642638"
+  "last_updated": "2026-12-03T21:44:36.260571"
 }
