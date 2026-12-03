@@ -9178,7 +9178,28 @@
       "transliteration": "Hwaginando najeo yeonrakhakeyo",
       "category": "Making Plans",
       "generated_at": "2026-12-03T03:09:43.565864"
+    },
+    {
+      "english": "Where is the check-in counter, please?",
+      "korean": "체크인 카운터가 어디예요?",
+      "transliteration": "Chekeuin kaunteoga eodi-eyo?",
+      "category": "Airport",
+      "generated_at": "2026-12-03T12:07:36.642616"
+    },
+    {
+      "english": "Is this the right line for baggage?",
+      "korean": "짐 찾는 줄이 여기 맞아요?",
+      "transliteration": "Jiminajneun juri yeogi masayo?",
+      "category": "Airport",
+      "generated_at": "2026-12-03T12:07:36.642633"
+    },
+    {
+      "english": "I have a carry-on bag only.",
+      "korean": "저는 기내 가방만 있어요.",
+      "transliteration": "Jeoneun ginae gabangman isseoyo.",
+      "category": "Airport",
+      "generated_at": "2026-12-03T12:07:36.642636"
     }
   ],
-  "last_updated": "2026-12-03T03:09:43.565865"
+  "last_updated": "2026-12-03T12:07:36.642638"
 }
