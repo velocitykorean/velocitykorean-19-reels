@@ -9157,7 +9157,28 @@
       "transliteration": "Sesuhago, yangchihayo",
       "category": "Daily Routine",
       "generated_at": "2026-12-02T17:46:17.793692"
+    },
+    {
+      "english": "Let’s make a plan for tomorrow.",
+      "korean": "내일 일정 같이 짜요.",
+      "transliteration": "Naeil iljeong gachi jjaeyo",
+      "category": "Making Plans",
+      "generated_at": "2026-12-03T03:09:43.565848"
+    },
+    {
+      "english": "What do you want to do this weekend?",
+      "korean": "이번 주말에 뭐 할래요?",
+      "transliteration": "Ibeon jumal-e mwo hallaeyo",
+      "category": "Making Plans",
+      "generated_at": "2026-12-03T03:09:43.565862"
+    },
+    {
+      "english": "I’ll check and get back to you.",
+      "korean": "확인하고 나중에 연락할게요.",
+      "transliteration": "Hwaginando najeo yeonrakhakeyo",
+      "category": "Making Plans",
+      "generated_at": "2026-12-03T03:09:43.565864"
     }
   ],
-  "last_updated": "2026-12-02T17:46:17.793693"
+  "last_updated": "2026-12-03T03:09:43.565865"
 }
