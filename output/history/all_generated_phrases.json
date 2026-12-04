@@ -9241,7 +9241,28 @@
       "transliteration": "Seoljeonghaneun geo dowajul su isseoyo",
       "category": "Technology",
       "generated_at": "2026-12-04T04:50:16.874289"
+    },
+    {
+      "english": "You look great today, really!",
+      "korean": "오늘 진짜 멋져 보여요!",
+      "transliteration": "Oneul jinjjja meojyeo boyeoyo!",
+      "category": "Compliments",
+      "generated_at": "2026-12-04T11:13:00.054260"
+    },
+    {
+      "english": "That color suits you so well.",
+      "korean": "그 색 진짜 잘 어울려요.",
+      "transliteration": "Geu saek jinjjja jal eoullyeoyo.",
+      "category": "Compliments",
+      "generated_at": "2026-12-04T11:13:00.054274"
+    },
+    {
+      "english": "You’re so easy to talk to.",
+      "korean": "너무 편하게 얘기할 수 있어요.",
+      "transliteration": "Neomu pyeonhage yegi kael su isseoyo.",
+      "category": "Compliments",
+      "generated_at": "2026-12-04T11:13:00.054276"
     }
   ],
-  "last_updated": "2026-12-04T04:50:16.874290"
+  "last_updated": "2026-12-04T11:13:00.054278"
 }
