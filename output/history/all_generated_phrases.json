@@ -9220,7 +9220,28 @@
       "transliteration": "Geugeo dasi seolmyeonghae jul-laeyo",
       "category": "School",
       "generated_at": "2026-12-03T21:44:36.260570"
+    },
+    {
+      "english": "I need to update my phone.",
+      "korean": "휴대폰 업데이트해야겠어요.",
+      "transliteration": "Hyudaepon eobdeiteu haeyagesseoyo",
+      "category": "Technology",
+      "generated_at": "2026-12-04T04:50:16.874274"
+    },
+    {
+      "english": "The Wi-Fi is acting weird again.",
+      "korean": "와이파이 또 이상해요.",
+      "transliteration": "Waipai tto isanghaeyo",
+      "category": "Technology",
+      "generated_at": "2026-12-04T04:50:16.874287"
+    },
+    {
+      "english": "Can you help me set it up?",
+      "korean": "설정하는 거 도와줄 수 있어요?",
+      "transliteration": "Seoljeonghaneun geo dowajul su isseoyo",
+      "category": "Technology",
+      "generated_at": "2026-12-04T04:50:16.874289"
     }
   ],
-  "last_updated": "2026-12-03T21:44:36.260571"
+  "last_updated": "2026-12-04T04:50:16.874290"
 }
