@@ -9262,7 +9262,28 @@
       "transliteration": "Neomu pyeonhage yegi kael su isseoyo.",
       "category": "Compliments",
       "generated_at": "2026-12-04T11:13:00.054276"
+    },
+    {
+      "english": "Please help, I can't breathe.",
+      "korean": "숨을 못 쉬겠어요, 도와주세요.",
+      "transliteration": "Sumeul mot swiwesseoyo, dowajuseyo",
+      "category": "Emergency",
+      "generated_at": "2026-12-04T18:27:13.426499"
+    },
+    {
+      "english": "Someone call an ambulance now, please.",
+      "korean": "구급차 좀 바로 불러주세요.",
+      "transliteration": "Gugu pcha jom baro bulleojuseyo",
+      "category": "Emergency",
+      "generated_at": "2026-12-04T18:27:13.426511"
+    },
+    {
+      "english": "My wallet got stolen, help me.",
+      "korean": "지갑 도난당했어요, 도와주세요.",
+      "transliteration": "Jigab dontandanghaesseoyo, dowajuseyo",
+      "category": "Emergency",
+      "generated_at": "2026-12-04T18:27:13.426513"
     }
   ],
-  "last_updated": "2026-12-04T11:13:00.054278"
+  "last_updated": "2026-12-04T18:27:13.426514"
 }
