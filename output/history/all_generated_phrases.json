@@ -9325,7 +9325,28 @@
       "transliteration": "Eumsik naoneun de eolmana kkeollyeoyo",
       "category": "Restaurant",
       "generated_at": "2026-12-05T12:38:48.113316"
+    },
+    {
+      "english": "Can we talk about the budget later?",
+      "korean": "예산은 나중에 얘기할까요?",
+      "transliteration": "Yesan-eun najunge yaegi-halkkayo?",
+      "category": "Business",
+      "generated_at": "2026-12-05T18:27:40.229520"
+    },
+    {
+      "english": "Thanks for sending the files.",
+      "korean": "파일 보내주셔서 감사합니다.",
+      "transliteration": "Pail bonaeju-seoseo gamsahamnida.",
+      "category": "Business",
+      "generated_at": "2026-12-05T18:27:40.229535"
+    },
+    {
+      "english": "I’ll review it and get back.",
+      "korean": "확인하고 다시 연락드릴게요.",
+      "transliteration": "Hwag-inhago dasi yeonragdeurilgeyo.",
+      "category": "Business",
+      "generated_at": "2026-12-05T18:27:40.229536"
     }
   ],
-  "last_updated": "2026-12-05T12:38:48.113318"
+  "last_updated": "2026-12-05T18:27:40.229538"
 }
