@@ -9283,7 +9283,28 @@
       "transliteration": "Jigab dontandanghaesseoyo, dowajuseyo",
       "category": "Emergency",
       "generated_at": "2026-12-04T18:27:13.426513"
+    },
+    {
+      "english": "Nice to meet you, really.",
+      "korean": "만나서 반가워요, 정말요.",
+      "transliteration": "Mannaseo bangawoyo, jammollyeoyo",
+      "category": "Introductions",
+      "generated_at": "2026-12-05T03:46:09.447088"
+    },
+    {
+      "english": "Thanks for helping me.",
+      "korean": "도와줘서 고마워요.",
+      "transliteration": "Dowa jyeoseo gomawoyo",
+      "category": "Introductions",
+      "generated_at": "2026-12-05T03:46:09.447101"
+    },
+    {
+      "english": "Sorry, I got here late.",
+      "korean": "미안해요, 늦었어요.",
+      "transliteration": "Mianhaseyo, neujeosseoyo",
+      "category": "Introductions",
+      "generated_at": "2026-12-05T03:46:09.447104"
     }
   ],
-  "last_updated": "2026-12-04T18:27:13.426514"
+  "last_updated": "2026-12-05T03:46:09.447106"
 }
