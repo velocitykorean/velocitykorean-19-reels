@@ -9304,7 +9304,28 @@
       "transliteration": "Mianhaseyo, neujeosseoyo",
       "category": "Introductions",
       "generated_at": "2026-12-05T03:46:09.447104"
+    },
+    {
+      "english": "Could we get water, please?",
+      "korean": "물 좀 부탁드려요.",
+      "transliteration": "Mul jom butakdeuryeo yo",
+      "category": "Restaurant",
+      "generated_at": "2026-12-05T12:38:48.113302"
+    },
+    {
+      "english": "Is there a set menu today?",
+      "korean": "오늘 세트 메뉴 있어요?",
+      "transliteration": "Oneul seteu menyu isseoyo",
+      "category": "Restaurant",
+      "generated_at": "2026-12-05T12:38:48.113315"
+    },
+    {
+      "english": "How long will it take?",
+      "korean": "음식 나오는 데 얼마나 걸려요?",
+      "transliteration": "Eumsik naoneun de eolmana kkeollyeoyo",
+      "category": "Restaurant",
+      "generated_at": "2026-12-05T12:38:48.113316"
     }
   ],
-  "last_updated": "2026-12-05T03:46:09.447106"
+  "last_updated": "2026-12-05T12:38:48.113318"
 }
