@@ -9388,7 +9388,28 @@
       "transliteration": "Jumal jal bonaess-eoyo?",
       "category": "Small Talk",
       "generated_at": "2026-12-06T12:39:14.548790"
+    },
+    {
+      "english": "Good morning, did you sleep well?",
+      "korean": "좋은 아침이에요, 잘 주무셨어요?",
+      "transliteration": "Joeun achimieyo, jal jumusyeosseoyo",
+      "category": "Greetings",
+      "generated_at": "2026-12-06T18:19:17.257023"
+    },
+    {
+      "english": "Hello, you’re right on time!",
+      "korean": "안녕하세요, 딱 맞춰 오셨네요!",
+      "transliteration": "Annyeonghaseyo, ttak machyeo osyeonneyo",
+      "category": "Greetings",
+      "generated_at": "2026-12-06T18:19:17.257037"
+    },
+    {
+      "english": "Hi, how was your morning?",
+      "korean": "안녕, 아침은 어땠어?",
+      "transliteration": "Annyeong, achimeun eottaesseo",
+      "category": "Greetings",
+      "generated_at": "2026-12-06T18:19:17.257038"
     }
   ],
-  "last_updated": "2026-12-06T12:39:14.548791"
+  "last_updated": "2026-12-06T18:19:17.257040"
 }
