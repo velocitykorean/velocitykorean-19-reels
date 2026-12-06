@@ -9346,7 +9346,28 @@
       "transliteration": "Hwag-inhago dasi yeonragdeurilgeyo.",
       "category": "Business",
       "generated_at": "2026-12-05T18:27:40.229536"
+    },
+    {
+      "english": "Excuse me, can I get a taxi?",
+      "korean": "저기요, 택시 불러주실 수 있어요?",
+      "transliteration": "Jeogiyo, taeksi bulleojusil su isseoyo",
+      "category": "Taxi",
+      "generated_at": "2026-12-06T03:25:55.846427"
+    },
+    {
+      "english": "Please take me to Seoul Station.",
+      "korean": "서울역까지 가주세요.",
+      "transliteration": "Seoulbyeokkkaji gajuseyo",
+      "category": "Taxi",
+      "generated_at": "2026-12-06T03:25:55.846444"
+    },
+    {
+      "english": "How much will it be?",
+      "korean": "요금이 얼마나 나와요?",
+      "transliteration": "Yogeum-i eolmana nawayo",
+      "category": "Taxi",
+      "generated_at": "2026-12-06T03:25:55.846446"
     }
   ],
-  "last_updated": "2026-12-05T18:27:40.229538"
+  "last_updated": "2026-12-06T03:25:55.846448"
 }
