@@ -9367,7 +9367,28 @@
       "transliteration": "Yogeum-i eolmana nawayo",
       "category": "Taxi",
       "generated_at": "2026-12-06T03:25:55.846446"
+    },
+    {
+      "english": "Hi, how’s your day going?",
+      "korean": "안녕하세요, 오늘 좀 괜찮아요?",
+      "transliteration": "Annyeonghaseyo, oneul jom gwaenchanaeyo?",
+      "category": "Small Talk",
+      "generated_at": "2026-12-06T12:39:14.548775"
+    },
+    {
+      "english": "What are you up to lately?",
+      "korean": "요즘 뭐 해요?",
+      "transliteration": "Yojeum mwo haeyo?",
+      "category": "Small Talk",
+      "generated_at": "2026-12-06T12:39:14.548788"
+    },
+    {
+      "english": "Did you have a good weekend?",
+      "korean": "주말 잘 보냈어요?",
+      "transliteration": "Jumal jal bonaess-eoyo?",
+      "category": "Small Talk",
+      "generated_at": "2026-12-06T12:39:14.548790"
     }
   ],
-  "last_updated": "2026-12-06T03:25:55.846448"
+  "last_updated": "2026-12-06T12:39:14.548791"
 }
