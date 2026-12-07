@@ -9409,7 +9409,28 @@
       "transliteration": "Annyeong, achimeun eottaesseo",
       "category": "Greetings",
       "generated_at": "2026-12-06T18:19:17.257038"
+    },
+    {
+      "english": "Hi, what can I order today?",
+      "korean": "어서 오세요, 뭐 드릴까요?",
+      "transliteration": "Eoseo oseyo, mwo deurilkka yo?",
+      "category": "Coffee Shop",
+      "generated_at": "2026-12-07T03:45:24.366882"
+    },
+    {
+      "english": "Do you have oat milk available?",
+      "korean": "오트밀 있어요?",
+      "transliteration": "Oteumil isseoyo?",
+      "category": "Coffee Shop",
+      "generated_at": "2026-12-07T03:45:24.366897"
+    },
+    {
+      "english": "Can I get a small latte, please?",
+      "korean": "라떼 작은 걸로 주세요.",
+      "transliteration": "Latte jakkeun geollo juseyo.",
+      "category": "Coffee Shop",
+      "generated_at": "2026-12-07T03:45:24.366902"
     }
   ],
-  "last_updated": "2026-12-06T18:19:17.257040"
+  "last_updated": "2026-12-07T03:45:24.366904"
 }
