@@ -9451,7 +9451,28 @@
       "transliteration": "Oneul seilhaneun geo isseoyo",
       "category": "Shopping",
       "generated_at": "2026-12-07T14:15:31.514615"
+    },
+    {
+      "english": "I need to drink more water today.",
+      "korean": "오늘 물 더 마셔야겠어요.",
+      "transliteration": "Oneul mul deo mashyeoyagesseoyo",
+      "category": "Health",
+      "generated_at": "2026-12-07T23:21:37.673797"
+    },
+    {
+      "english": "My stomach feels a bit off today.",
+      "korean": "오늘 배가 좀 이상해요.",
+      "transliteration": "Oneul baega jom isanghaeyo",
+      "category": "Health",
+      "generated_at": "2026-12-07T23:21:37.673809"
+    },
+    {
+      "english": "I think I’m getting a cold.",
+      "korean": "감기 걸리는 것 같아요.",
+      "transliteration": "Gamgi geollineun geot gatayo",
+      "category": "Health",
+      "generated_at": "2026-12-07T23:21:37.673811"
     }
   ],
-  "last_updated": "2026-12-07T14:15:31.514617"
+  "last_updated": "2026-12-07T23:21:37.673813"
 }
