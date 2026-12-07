@@ -9430,7 +9430,28 @@
       "transliteration": "Latte jakkeun geollo juseyo.",
       "category": "Coffee Shop",
       "generated_at": "2026-12-07T03:45:24.366902"
+    },
+    {
+      "english": "Excuse me, could you help me?",
+      "korean": "저기요, 잠깐만 도와주실 수 있어요?",
+      "transliteration": "Jeogiyo, jamkkanman dowajusil su isseoyo",
+      "category": "Shopping",
+      "generated_at": "2026-12-07T14:15:31.514595"
+    },
+    {
+      "english": "This looks nice, can I try it on?",
+      "korean": "이거 괜찮아 보여요, 입어봐도 돼요?",
+      "transliteration": "Igeo gwaenchanha boyeoyo, ibeobwa do dwaeyo",
+      "category": "Shopping",
+      "generated_at": "2026-12-07T14:15:31.514614"
+    },
+    {
+      "english": "Is there anything on sale today?",
+      "korean": "오늘 세일하는 거 있어요?",
+      "transliteration": "Oneul seilhaneun geo isseoyo",
+      "category": "Shopping",
+      "generated_at": "2026-12-07T14:15:31.514615"
     }
   ],
-  "last_updated": "2026-12-07T03:45:24.366904"
+  "last_updated": "2026-12-07T14:15:31.514617"
 }
