@@ -9472,7 +9472,28 @@
       "transliteration": "Gamgi geollineun geot gatayo",
       "category": "Health",
       "generated_at": "2026-12-07T23:21:37.673811"
+    },
+    {
+      "english": "Can I get a mild soup, please?",
+      "korean": "순한 국물로 하나 해주실 수 있어요?",
+      "transliteration": "Sunhan gungmulro hana haejusil su isseoyo",
+      "category": "Food",
+      "generated_at": "2026-12-08T07:50:59.858060"
+    },
+    {
+      "english": "Is there any grilled meat today?",
+      "korean": "오늘 구운 고기 있어요?",
+      "transliteration": "Oneul guun gogi isseoyo",
+      "category": "Food",
+      "generated_at": "2026-12-08T07:50:59.858072"
+    },
+    {
+      "english": "I’ll take one serving of bibimbap.",
+      "korean": "비빔밥 한 그릇 주세요.",
+      "transliteration": "Bibimbap han geureot juseyo",
+      "category": "Food",
+      "generated_at": "2026-12-08T07:50:59.858074"
     }
   ],
-  "last_updated": "2026-12-07T23:21:37.673813"
+  "last_updated": "2026-12-08T07:50:59.858075"
 }
