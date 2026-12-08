@@ -9514,7 +9514,28 @@
       "transliteration": "Ipsilhal ttae bojeunggeum naeya haeyo",
       "category": "Hotel",
       "generated_at": "2026-12-08T15:11:04.890060"
+    },
+    {
+      "english": "Count with me, start now.",
+      "korean": "나랑 같이 세자, 시작!",
+      "transliteration": "Nara go gachi seja, sijak!",
+      "category": "Numbers",
+      "generated_at": "2026-12-08T21:37:40.483761"
+    },
+    {
+      "english": "I’ve got two spare pens.",
+      "korean": "펜 두 자루 더 있어요.",
+      "transliteration": "Pen du jaru deo isseoyo",
+      "category": "Numbers",
+      "generated_at": "2026-12-08T21:37:40.483775"
+    },
+    {
+      "english": "Can you give me three more?",
+      "korean": "세 개만 더 주실 수 있어요?",
+      "transliteration": "Se gae man deo jusil su isseoyo",
+      "category": "Numbers",
+      "generated_at": "2026-12-08T21:37:40.483777"
     }
   ],
-  "last_updated": "2026-12-08T15:11:04.890062"
+  "last_updated": "2026-12-08T21:37:40.483779"
 }
