@@ -9493,7 +9493,28 @@
       "transliteration": "Bibimbap han geureot juseyo",
       "category": "Food",
       "generated_at": "2026-12-08T07:50:59.858074"
+    },
+    {
+      "english": "Could I get a room upgrade, please?",
+      "korean": "객실 업그레이드 가능할까요?",
+      "transliteration": "Gaeksil upgeureideu ganeunghalkkayo",
+      "category": "Hotel",
+      "generated_at": "2026-12-08T15:11:04.890041"
+    },
+    {
+      "english": "Do you offer late checkout?",
+      "korean": "레이트 체크아웃도 돼요?",
+      "transliteration": "Reiteu chekchekautto dwaeyo",
+      "category": "Hotel",
+      "generated_at": "2026-12-08T15:11:04.890058"
+    },
+    {
+      "english": "Is there a deposit when checking in?",
+      "korean": "입실할 때 보증금 내야 해요?",
+      "transliteration": "Ipsilhal ttae bojeunggeum naeya haeyo",
+      "category": "Hotel",
+      "generated_at": "2026-12-08T15:11:04.890060"
     }
   ],
-  "last_updated": "2026-12-08T07:50:59.858075"
+  "last_updated": "2026-12-08T15:11:04.890062"
 }
