@@ -9535,7 +9535,28 @@
       "transliteration": "Se gae man deo jusil su isseoyo",
       "category": "Numbers",
       "generated_at": "2026-12-08T21:37:40.483777"
+    },
+    {
+      "english": "I’ll call you at nine tonight.",
+      "korean": "오늘 밤 아홉 시에 전화할게요.",
+      "transliteration": "Oneul bam ahop si-e jeonhwahalgeyo",
+      "category": "Time",
+      "generated_at": "2026-12-09T07:01:04.294162"
+    },
+    {
+      "english": "Let’s grab lunch at noon tomorrow.",
+      "korean": "내일 점심때 같이 먹을까요?",
+      "transliteration": "Naeil jeomsimttae gachi meogeulkkayo",
+      "category": "Time",
+      "generated_at": "2026-12-09T07:01:04.294177"
+    },
+    {
+      "english": "The movie starts at 6 sharp.",
+      "korean": "영화는 여섯 시 정각에 시작해요.",
+      "transliteration": "Yeonghwaneun yeoseot si jeongak-e sijakhaeyo",
+      "category": "Time",
+      "generated_at": "2026-12-09T07:01:04.294178"
     }
   ],
-  "last_updated": "2026-12-08T21:37:40.483779"
+  "last_updated": "2026-12-09T07:01:04.294179"
 }
