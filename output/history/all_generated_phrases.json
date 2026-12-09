@@ -9556,7 +9556,28 @@
       "transliteration": "Yeonghwaneun yeoseot si jeongak-e sijakhaeyo",
       "category": "Time",
       "generated_at": "2026-12-09T07:01:04.294178"
+    },
+    {
+      "english": "I like talking with you, honestly.",
+      "korean": "솔직히, 너랑 대화하는 게 좋아.",
+      "transliteration": "Soljikhi, neonhang daehwaehaneun ge joh-a.",
+      "category": "Dating",
+      "generated_at": "2026-12-09T17:23:43.419707"
+    },
+    {
+      "english": "Do you want to grab coffee soon?",
+      "korean": "나중에 커피 한 잔 할래요?",
+      "transliteration": "Najungeo keopi han jan hallaeyo?",
+      "category": "Dating",
+      "generated_at": "2026-12-09T17:23:43.419717"
+    },
+    {
+      "english": "Should we meet up after work?",
+      "korean": "퇴근하고 우리 만날까요?",
+      "transliteration": "Twegenhago uri mannalkkayo?",
+      "category": "Dating",
+      "generated_at": "2026-12-09T17:23:43.419719"
     }
   ],
-  "last_updated": "2026-12-09T07:01:04.294179"
+  "last_updated": "2026-12-09T17:23:43.419721"
 }
