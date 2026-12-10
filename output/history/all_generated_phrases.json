@@ -9598,7 +9598,28 @@
       "transliteration": "Gajokdeul da jal jinaegil baralkkeyo",
       "category": "Family",
       "generated_at": "2026-12-10T00:24:16.645224"
+    },
+    {
+      "english": "I’m so excited right now.",
+      "korean": "지금 너무 신나요.",
+      "transliteration": "Jigeum neomu sinayo.",
+      "category": "Emotions",
+      "generated_at": "2026-12-10T10:42:50.774562"
+    },
+    {
+      "english": "That made me smile.",
+      "korean": "그거 보니까 웃음이 나왔어요.",
+      "transliteration": "Geugeo bonikka useum-i nawasseoyo.",
+      "category": "Emotions",
+      "generated_at": "2026-12-10T10:42:50.774576"
+    },
+    {
+      "english": "I feel safe with you.",
+      "korean": "당신이랑 있으면 마음이 편해요.",
+      "transliteration": "Dangsin-i-rang iseumyeon maeumi pyeonhaeyo.",
+      "category": "Emotions",
+      "generated_at": "2026-12-10T10:42:50.774578"
     }
   ],
-  "last_updated": "2026-12-10T00:24:16.645226"
+  "last_updated": "2026-12-10T10:42:50.774580"
 }
