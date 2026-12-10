@@ -9577,7 +9577,28 @@
       "transliteration": "Twegenhago uri mannalkkayo?",
       "category": "Dating",
       "generated_at": "2026-12-09T17:23:43.419719"
+    },
+    {
+      "english": "How are your parents these days?",
+      "korean": "요즘 부모님은 어떠세요?",
+      "transliteration": "Yoyeum bumonimeun eotteoseyo",
+      "category": "Family",
+      "generated_at": "2026-12-10T00:24:16.645209"
+    },
+    {
+      "english": "Tell me about your mom and dad.",
+      "korean": "엄마랑 아빠 얘기해 주세요.",
+      "transliteration": "Eommhang appa yaegihe juseyo",
+      "category": "Family",
+      "generated_at": "2026-12-10T00:24:16.645223"
+    },
+    {
+      "english": "I hope everyone is doing well.",
+      "korean": "가족들 다 잘 지내길 바랄게요.",
+      "transliteration": "Gajokdeul da jal jinaegil baralkkeyo",
+      "category": "Family",
+      "generated_at": "2026-12-10T00:24:16.645224"
     }
   ],
-  "last_updated": "2026-12-09T17:23:43.419721"
+  "last_updated": "2026-12-10T00:24:16.645226"
 }
