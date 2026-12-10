@@ -9619,7 +9619,28 @@
       "transliteration": "Dangsin-i-rang iseumyeon maeumi pyeonhaeyo.",
       "category": "Emotions",
       "generated_at": "2026-12-10T10:42:50.774578"
+    },
+    {
+      "english": "Sorry, I bumped into you just now.",
+      "korean": "아까 제가 부딪혔어요, 죄송해요.",
+      "transliteration": "Akkae jega budijyeosseoyo, joesonghaeyo",
+      "category": "Apologizing",
+      "generated_at": "2026-12-10T19:07:29.398829"
+    },
+    {
+      "english": "Sorry, I spoke too harshly.",
+      "korean": "말을 너무 심하게 했어요, 미안해요.",
+      "transliteration": "Mareul neomu simhage haesseoyo, mianhaeyo",
+      "category": "Apologizing",
+      "generated_at": "2026-12-10T19:07:29.398843"
+    },
+    {
+      "english": "Sorry, I forgot your call.",
+      "korean": "전화 잊었어요, 정말 죄송해요.",
+      "transliteration": "Jeonhwa itteosseoyo, jeongmal joesonghaeyo",
+      "category": "Apologizing",
+      "generated_at": "2026-12-10T19:07:29.398846"
     }
   ],
-  "last_updated": "2026-12-10T10:42:50.774580"
+  "last_updated": "2026-12-10T19:07:29.398848"
 }
