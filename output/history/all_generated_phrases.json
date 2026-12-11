@@ -9682,7 +9682,28 @@
       "transliteration": "Ja, nagaja.",
       "category": "Friends",
       "generated_at": "2026-12-11T11:44:23.780958"
+    },
+    {
+      "english": "Excuse me, how do I get there?",
+      "korean": "저기요, 거기 어떻게 가요?",
+      "transliteration": "Jeogiyo, geogi eotteoke gayo",
+      "category": "Travel",
+      "generated_at": "2026-12-11T20:08:16.347420"
+    },
+    {
+      "english": "Is there a bank nearby?",
+      "korean": "근처에 은행 있어요?",
+      "transliteration": "Geuncheo e eunhaeng isseoyo",
+      "category": "Travel",
+      "generated_at": "2026-12-11T20:08:16.347431"
+    },
+    {
+      "english": "Can you recommend a good restaurant?",
+      "korean": "맛집 추천해 주실 수 있어요?",
+      "transliteration": "Matjip chucheonhae jusil su isseoyo",
+      "category": "Travel",
+      "generated_at": "2026-12-11T20:08:16.347433"
     }
   ],
-  "last_updated": "2026-12-11T11:44:23.780959"
+  "last_updated": "2026-12-11T20:08:16.347435"
 }
