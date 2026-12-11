@@ -9640,7 +9640,28 @@
       "transliteration": "Jeonhwa itteosseoyo, jeongmal joesonghaeyo",
       "category": "Apologizing",
       "generated_at": "2026-12-10T19:07:29.398846"
+    },
+    {
+      "english": "Walk straight, then turn right.",
+      "korean": "계속 직진하다가, 오른쪽으로 돌아가세요.",
+      "transliteration": "Gyesok jinjinhada-ga, oneunjjok-euro dola-gaseyo",
+      "category": "Directions",
+      "generated_at": "2026-12-11T02:56:45.419563"
+    },
+    {
+      "english": "Turn right at the traffic light.",
+      "korean": "신호등에서 오른쪽으로 가세요.",
+      "transliteration": "Singhodeung-eseo oneunjjok-euro gaseyo",
+      "category": "Directions",
+      "generated_at": "2026-12-11T02:56:45.419580"
+    },
+    {
+      "english": "Go two blocks, then stop.",
+      "korean": "두 블록만 가고, 여기서 멈춰요.",
+      "transliteration": "Du beullokman gao, yeogiseo meomchweoyo",
+      "category": "Directions",
+      "generated_at": "2026-12-11T02:56:45.419582"
     }
   ],
-  "last_updated": "2026-12-10T19:07:29.398848"
+  "last_updated": "2026-12-11T02:56:45.419584"
 }
