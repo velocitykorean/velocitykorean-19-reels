@@ -9661,7 +9661,28 @@
       "transliteration": "Du beullokman gao, yeogiseo meomchweoyo",
       "category": "Directions",
       "generated_at": "2026-12-11T02:56:45.419582"
+    },
+    {
+      "english": "I’m running a bit late today.",
+      "korean": "오늘 좀 늦을 것 같아요.",
+      "transliteration": "Oneul jom neujeul geot gatayo.",
+      "category": "Friends",
+      "generated_at": "2026-12-11T11:44:23.780943"
+    },
+    {
+      "english": "No worries, we’ve got time.",
+      "korean": "괜찮아요, 시간 있어요.",
+      "transliteration": "Gwaenchanhayo, sigan isseoyo.",
+      "category": "Friends",
+      "generated_at": "2026-12-11T11:44:23.780956"
+    },
+    {
+      "english": "Come on, let’s head out.",
+      "korean": "자, 나가자.",
+      "transliteration": "Ja, nagaja.",
+      "category": "Friends",
+      "generated_at": "2026-12-11T11:44:23.780958"
     }
   ],
-  "last_updated": "2026-12-11T02:56:45.419584"
+  "last_updated": "2026-12-11T11:44:23.780959"
 }
