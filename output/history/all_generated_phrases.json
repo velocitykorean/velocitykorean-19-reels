@@ -9724,7 +9724,28 @@
       "transliteration": "Hanguk deurama bomyeon gyesok boge dwaeyo",
       "category": "Hobbies",
       "generated_at": "2026-12-12T02:55:36.195773"
+    },
+    {
+      "english": "Let’s figure out a plan together.",
+      "korean": "같이 계획부터 잡아볼까요?",
+      "transliteration": "Gachi gyehoekkkeo bapjabolkkayo",
+      "category": "Making Plans",
+      "generated_at": "2026-12-12T11:58:09.500712"
+    },
+    {
+      "english": "We should decide after dinner.",
+      "korean": "저녁 먹고 나서 정하자.",
+      "transliteration": "Jeonyeok meokko naseo jeonghaja",
+      "category": "Making Plans",
+      "generated_at": "2026-12-12T11:58:09.500726"
+    },
+    {
+      "english": "What time works best for you?",
+      "korean": "너한테 제일 좋은 시간 뭐야?",
+      "transliteration": "Neohante jeil joeun sigan mwoya",
+      "category": "Making Plans",
+      "generated_at": "2026-12-12T11:58:09.500728"
     }
   ],
-  "last_updated": "2026-12-12T02:55:36.195775"
+  "last_updated": "2026-12-12T11:58:09.500730"
 }
