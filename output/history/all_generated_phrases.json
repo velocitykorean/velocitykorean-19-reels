@@ -9745,7 +9745,28 @@
       "transliteration": "Neohante jeil joeun sigan mwoya",
       "category": "Making Plans",
       "generated_at": "2026-12-12T11:58:09.500728"
+    },
+    {
+      "english": "What’s the homework for today?",
+      "korean": "오늘 숙제 뭐예요?",
+      "transliteration": "Oneul sukje mwoyeyo?",
+      "category": "School",
+      "generated_at": "2026-12-12T18:57:29.679982"
+    },
+    {
+      "english": "I forgot my notebook today.",
+      "korean": "오늘 공책을 깜빡했어요.",
+      "transliteration": "Oneul gongchaegeul kkaemppakhaesseoyo.",
+      "category": "School",
+      "generated_at": "2026-12-12T18:57:29.679993"
+    },
+    {
+      "english": "Can I borrow your pencil?",
+      "korean": "연필 좀 빌려도 돼요?",
+      "transliteration": "Yeonpil jom billyeodo dwaeyo?",
+      "category": "School",
+      "generated_at": "2026-12-12T18:57:29.679994"
     }
   ],
-  "last_updated": "2026-12-12T11:58:09.500730"
+  "last_updated": "2026-12-12T18:57:29.679996"
 }
