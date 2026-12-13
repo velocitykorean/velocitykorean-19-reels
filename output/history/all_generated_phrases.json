@@ -9787,7 +9787,28 @@
       "transliteration": "Yeogi-seo tapsunggwon bada-yo?",
       "category": "Airport",
       "generated_at": "2026-12-13T01:37:35.966548"
+    },
+    {
+      "english": "Sorry, I missed that. Could you repeat?",
+      "korean": "죄송해요, 방금 못 들었어요. 다시 말해 주세요.",
+      "transliteration": "Joesonghaeyo, banggeum mot deureosseoyo. Dasi malhae juseyo",
+      "category": "Work",
+      "generated_at": "2026-12-13T09:45:42.136941"
+    },
+    {
+      "english": "Where is the nearest subway station?",
+      "korean": "가장 가까운 지하철역이 어디예요?",
+      "transliteration": "Gajang gakkaun jihacheollyeok-i eodieyo",
+      "category": "Work",
+      "generated_at": "2026-12-13T09:45:42.136954"
+    },
+    {
+      "english": "I’ll be there in about ten minutes.",
+      "korean": "10분쯤 뒤에 갈게요.",
+      "transliteration": "Sip bun jumeon dui-e galkkeyo",
+      "category": "Work",
+      "generated_at": "2026-12-13T09:45:42.136956"
     }
   ],
-  "last_updated": "2026-12-13T01:37:35.966549"
+  "last_updated": "2026-12-13T09:45:42.136957"
 }
