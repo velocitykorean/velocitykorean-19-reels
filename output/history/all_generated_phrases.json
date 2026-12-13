@@ -9808,7 +9808,28 @@
       "transliteration": "Sip bun jumeon dui-e galkkeyo",
       "category": "Work",
       "generated_at": "2026-12-13T09:45:42.136956"
+    },
+    {
+      "english": "The sun is out today, finally.",
+      "korean": "오늘 햇빛이 드디어 나왔어요.",
+      "transliteration": "Oneul haetbit-i deudireo nawasseoyo",
+      "category": "Weather",
+      "generated_at": "2026-12-13T18:30:06.758292"
+    },
+    {
+      "english": "The wind is blowing pretty hard.",
+      "korean": "바람이 꽤 세게 불어요.",
+      "transliteration": "Barami kkwae sege bureoyo",
+      "category": "Weather",
+      "generated_at": "2026-12-13T18:30:06.758303"
+    },
+    {
+      "english": "It's getting chilly, bring a jacket.",
+      "korean": "점점 추워지니 겉옷 가져와요.",
+      "transliteration": "Jeomjeom chuwojini geoteos gat-eowayo",
+      "category": "Weather",
+      "generated_at": "2026-12-13T18:30:06.758304"
     }
   ],
-  "last_updated": "2026-12-13T09:45:42.136957"
+  "last_updated": "2026-12-13T18:30:06.758306"
 }

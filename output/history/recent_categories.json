@@ -2,7 +2,6 @@
   "date": null,
   "last_3_days": [],
   "recent_categories": [
-    "Introductions",
     "Restaurant",
     "Business",
     "Taxi",
@@ -26,7 +25,8 @@
     "Making Plans",
     "School",
     "Airport",
-    "Work"
+    "Work",
+    "Weather"
   ],
-  "last_updated": "2026-12-13T09:45:34.493868"
+  "last_updated": "2026-12-13T18:29:57.461021"
 }
