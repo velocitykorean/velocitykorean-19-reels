@@ -9766,7 +9766,28 @@
       "transliteration": "Yeonpil jom billyeodo dwaeyo?",
       "category": "School",
       "generated_at": "2026-12-12T18:57:29.679994"
+    },
+    {
+      "english": "Where can I buy a ticket?",
+      "korean": "표는 어디서 사요?",
+      "transliteration": "Pyo-neun eodi-seo sa-yo?",
+      "category": "Airport",
+      "generated_at": "2026-12-13T01:37:35.966534"
+    },
+    {
+      "english": "Do I need to check in online?",
+      "korean": "온라인 체크인이 필요해요?",
+      "transliteration": "Onrain cheekeushi-ga piryohae-yo?",
+      "category": "Airport",
+      "generated_at": "2026-12-13T01:37:35.966546"
+    },
+    {
+      "english": "Can I get boarding pass here?",
+      "korean": "여기서 탑승권 받아요?",
+      "transliteration": "Yeogi-seo tapsunggwon bada-yo?",
+      "category": "Airport",
+      "generated_at": "2026-12-13T01:37:35.966548"
     }
   ],
-  "last_updated": "2026-12-12T18:57:29.679996"
+  "last_updated": "2026-12-13T01:37:35.966549"
 }
