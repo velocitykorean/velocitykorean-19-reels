@@ -9850,7 +9850,28 @@
       "transliteration": "Nagige jeon-e seo chimdae jeongni buteo haeyo",
       "category": "Daily Routine",
       "generated_at": "2026-12-14T01:24:49.582498"
+    },
+    {
+      "english": "You look really nice today, wow.",
+      "korean": "오늘 진짜 멋지다, 와.",
+      "transliteration": "Oneul jinjjja meotjida, wa.",
+      "category": "Compliments",
+      "generated_at": "2026-12-14T10:09:54.238726"
+    },
+    {
+      "english": "Your smile makes the room brighter.",
+      "korean": "웃는 거 보니까 분위기가 더 좋아져.",
+      "transliteration": "Usneun geo bonikka bunwigi deo joajyeo.",
+      "category": "Compliments",
+      "generated_at": "2026-12-14T10:09:54.238738"
+    },
+    {
+      "english": "You’re doing great, keep it up.",
+      "korean": "너무 잘하고 있어, 계속해!",
+      "transliteration": "Neomu jalhago isseo, gyesokhae!",
+      "category": "Compliments",
+      "generated_at": "2026-12-14T10:09:54.238740"
     }
   ],
-  "last_updated": "2026-12-14T01:24:49.582500"
+  "last_updated": "2026-12-14T10:09:54.238742"
 }
