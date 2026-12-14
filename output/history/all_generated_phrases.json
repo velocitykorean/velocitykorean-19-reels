@@ -9829,7 +9829,28 @@
       "transliteration": "Jeomjeom chuwojini geoteos gat-eowayo",
       "category": "Weather",
       "generated_at": "2026-12-13T18:30:06.758304"
+    },
+    {
+      "english": "I wake up and look out the window.",
+      "korean": "창밖을 한 번 보고 일어나요.",
+      "transliteration": "Changbakk eoneun once bogo il-eonayo",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-14T01:24:49.582486"
+    },
+    {
+      "english": "I sit up, then pull on my clothes.",
+      "korean": "벌떡 일어나서 옷부터 입어요.",
+      "transliteration": "Beoltt eok il-eonaseo osbuteo ibeoyo",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-14T01:24:49.582496"
+    },
+    {
+      "english": "I tidy the bed quickly before leaving.",
+      "korean": "나가기 전에 침대 정리부터 해요.",
+      "transliteration": "Nagige jeon-e seo chimdae jeongni buteo haeyo",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-14T01:24:49.582498"
     }
   ],
-  "last_updated": "2026-12-13T18:30:06.758306"
+  "last_updated": "2026-12-14T01:24:49.582500"
 }
