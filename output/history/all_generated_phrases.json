@@ -9871,7 +9871,28 @@
       "transliteration": "Neomu jalhago isseo, gyesokhae!",
       "category": "Compliments",
       "generated_at": "2026-12-14T10:09:54.238740"
+    },
+    {
+      "english": "I need help, something is happening now.",
+      "korean": "도와주세요, 지금 무슨 일이에요.",
+      "transliteration": "Dowa juseyo, jigeum mueosi ei yo.",
+      "category": "Emergency",
+      "generated_at": "2026-12-14T20:02:57.084389"
+    },
+    {
+      "english": "Please call for police help.",
+      "korean": "경찰 불러 주세요, 부탁드려요.",
+      "transliteration": "Gyeongchal bulleo juseyo, butakdeuryeo yo.",
+      "category": "Emergency",
+      "generated_at": "2026-12-14T20:02:57.084401"
+    },
+    {
+      "english": "Thief took my phone, help!",
+      "korean": "전화 뺏겼어요, 도와주세요!",
+      "transliteration": "Jeonhwa bbaetgyeosseoyo, dowa juseyo!",
+      "category": "Emergency",
+      "generated_at": "2026-12-14T20:02:57.084403"
     }
   ],
-  "last_updated": "2026-12-14T10:09:54.238742"
+  "last_updated": "2026-12-14T20:02:57.084405"
 }
