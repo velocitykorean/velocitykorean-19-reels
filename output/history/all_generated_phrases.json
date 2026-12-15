@@ -9892,7 +9892,28 @@
       "transliteration": "Jeonhwa bbaetgyeosseoyo, dowa juseyo!",
       "category": "Emergency",
       "generated_at": "2026-12-14T20:02:57.084403"
+    },
+    {
+      "english": "Hi, I’m learning Korean from today.",
+      "korean": "안녕하세요, 오늘부터 한국어 배워요.",
+      "transliteration": "Annyeonghaseyo, oneulbuteo hangugeo baewo yo",
+      "category": "Introductions",
+      "generated_at": "2026-12-15T07:07:43.345033"
+    },
+    {
+      "english": "I’m a beginner, please go easy on me.",
+      "korean": "저는 초보예요, 편하게 말해 주세요.",
+      "transliteration": "Jeoneun choboeye yo, pyeonhage malhae juseyo",
+      "category": "Introductions",
+      "generated_at": "2026-12-15T07:07:43.345045"
+    },
+    {
+      "english": "I came here for the language class.",
+      "korean": "여기 언어 수업 들으러 왔어요.",
+      "transliteration": "Yeogi eoneo su-eope deul-eoseo wasseo yo",
+      "category": "Introductions",
+      "generated_at": "2026-12-15T07:07:43.345047"
     }
   ],
-  "last_updated": "2026-12-14T20:02:57.084405"
+  "last_updated": "2026-12-15T07:07:43.345049"
 }
