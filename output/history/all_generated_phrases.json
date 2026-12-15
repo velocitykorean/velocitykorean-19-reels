@@ -9913,7 +9913,28 @@
       "transliteration": "Yeogi eoneo su-eope deul-eoseo wasseo yo",
       "category": "Introductions",
       "generated_at": "2026-12-15T07:07:43.345047"
+    },
+    {
+      "english": "Nice to meet you, again.",
+      "korean": "다시 만나서 반가워요.",
+      "transliteration": "Dasi mannaseo bangawoyo",
+      "category": "Small Talk",
+      "generated_at": "2026-12-15T16:12:23.031904"
+    },
+    {
+      "english": "How’s the weather treating you today?",
+      "korean": "오늘 날씨 어때요?",
+      "transliteration": "Oneul nalssi eo ttayeyo",
+      "category": "Small Talk",
+      "generated_at": "2026-12-15T16:12:23.031932"
+    },
+    {
+      "english": "I’m heading out now, see you.",
+      "korean": "저 이제 나갈게요, 또 봐요.",
+      "transliteration": "Jeo ije nagalkkeyo, tto bwayo",
+      "category": "Small Talk",
+      "generated_at": "2026-12-15T16:12:23.031935"
     }
   ],
-  "last_updated": "2026-12-15T07:07:43.345049"
+  "last_updated": "2026-12-15T16:12:23.031937"
 }
