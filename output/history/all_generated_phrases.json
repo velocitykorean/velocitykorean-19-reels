@@ -9934,7 +9934,28 @@
       "transliteration": "Jeo ije nagalkkeyo, tto bwayo",
       "category": "Small Talk",
       "generated_at": "2026-12-15T16:12:23.031935"
+    },
+    {
+      "english": "Could you share the status update, please?",
+      "korean": "진행 상황, 공유해 주실 수 있을까요?",
+      "transliteration": "Jinheang sanghwang, gongyuhae jusil su isseulkkayo?",
+      "category": "Business",
+      "generated_at": "2026-12-15T23:51:13.761688"
+    },
+    {
+      "english": "Let’s align on next steps together.",
+      "korean": "다음 단계는 같이 맞춰볼까요?",
+      "transliteration": "Daeum danga-neun gachi majchwo-bolkka yo?",
+      "category": "Business",
+      "generated_at": "2026-12-15T23:51:13.761701"
+    },
+    {
+      "english": "What’s the timeline for this project?",
+      "korean": "이 프로젝트 일정이 어떻게 돼요?",
+      "transliteration": "I peurojekteu iljeong-i eotteoke dwae-yo?",
+      "category": "Business",
+      "generated_at": "2026-12-15T23:51:13.761702"
     }
   ],
-  "last_updated": "2026-12-15T16:12:23.031937"
+  "last_updated": "2026-12-15T23:51:13.761704"
 }
