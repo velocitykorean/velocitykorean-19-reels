@@ -9997,7 +9997,28 @@
       "transliteration": "Ya, oraenmanida",
       "category": "Greetings",
       "generated_at": "2026-12-16T09:57:17.527406"
+    },
+    {
+      "english": "We’re ready to order now.",
+      "korean": "이제 주문할게요.",
+      "transliteration": "Ije jumunhalgeyo",
+      "category": "Restaurant",
+      "generated_at": "2026-12-16T14:53:10.147882"
+    },
+    {
+      "english": "Is this dish popular here?",
+      "korean": "이거 여기서 많이 드세요?",
+      "transliteration": "Igeo yeogiseo mani deuseyo",
+      "category": "Restaurant",
+      "generated_at": "2026-12-16T14:53:10.147910"
+    },
+    {
+      "english": "Can I get the mild version?",
+      "korean": "덜 맵게 해주실 수 있어요?",
+      "transliteration": "Deol maepge hae jusil su isseoyo",
+      "category": "Restaurant",
+      "generated_at": "2026-12-16T14:53:10.147912"
     }
   ],
-  "last_updated": "2026-12-16T09:57:17.527408"
+  "last_updated": "2026-12-16T14:53:10.147914"
 }
