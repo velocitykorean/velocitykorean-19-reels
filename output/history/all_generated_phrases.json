@@ -9976,7 +9976,28 @@
       "transliteration": "Jogeumman deo ppalli gajuseyo.",
       "category": "Taxi",
       "generated_at": "2026-12-16T04:35:14.417677"
+    },
+    {
+      "english": "Hi, nice to see you again.",
+      "korean": "안녕, 다시 만나서 반가워요.",
+      "transliteration": "Annyeong, dasi mannaseo bangawoyo",
+      "category": "Greetings",
+      "generated_at": "2026-12-16T09:57:17.527392"
+    },
+    {
+      "english": "Hello, how have you been?",
+      "korean": "안녕하세요, 잘 지냈어요?",
+      "transliteration": "Annyeonghaseyo, jal jinaesseoyo",
+      "category": "Greetings",
+      "generated_at": "2026-12-16T09:57:17.527405"
+    },
+    {
+      "english": "Hey, long time no see!",
+      "korean": "야, 오랜만이다!",
+      "transliteration": "Ya, oraenmanida",
+      "category": "Greetings",
+      "generated_at": "2026-12-16T09:57:17.527406"
     }
   ],
-  "last_updated": "2026-12-16T04:35:14.417679"
+  "last_updated": "2026-12-16T09:57:17.527408"
 }
