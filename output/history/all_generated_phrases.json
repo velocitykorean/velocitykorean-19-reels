@@ -10018,7 +10018,28 @@
       "transliteration": "Deol maepge hae jusil su isseoyo",
       "category": "Restaurant",
       "generated_at": "2026-12-16T14:53:10.147912"
+    },
+    {
+      "english": "Good morning, I’ll order now.",
+      "korean": "좋은 아침이에요, 주문할게요.",
+      "transliteration": "Joeun achimieyo, jumunhalgeyo",
+      "category": "Coffee Shop",
+      "generated_at": "2026-12-16T19:41:22.928493"
+    },
+    {
+      "english": "I’m craving something sweet today.",
+      "korean": "오늘은 달달한 거 먹고 싶어요.",
+      "transliteration": "Oneul-eun daldalhan geo meokgo sipeoyo",
+      "category": "Coffee Shop",
+      "generated_at": "2026-12-16T19:41:22.928504"
+    },
+    {
+      "english": "What do you recommend for first-timers?",
+      "korean": "처음 오면 뭐가 제일 맛있어요?",
+      "transliteration": "Cheoeum omaemyeo mwoga jedil masisseoyo",
+      "category": "Coffee Shop",
+      "generated_at": "2026-12-16T19:41:22.928506"
     }
   ],
-  "last_updated": "2026-12-16T14:53:10.147914"
+  "last_updated": "2026-12-16T19:41:22.928508"
 }
