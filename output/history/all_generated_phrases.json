@@ -9955,7 +9955,28 @@
       "transliteration": "I peurojekteu iljeong-i eotteoke dwae-yo?",
       "category": "Business",
       "generated_at": "2026-12-15T23:51:13.761702"
+    },
+    {
+      "english": "Hi, can you take me to this address?",
+      "korean": "저기요, 여기 주소로 가주세요.",
+      "transliteration": "Jeogiyo, yeogi juso-ro gajuseyo.",
+      "category": "Taxi",
+      "generated_at": "2026-12-16T04:35:14.417664"
+    },
+    {
+      "english": "Stop here, please.",
+      "korean": "여기서 세워 주세요.",
+      "transliteration": "Yeogiseo sewo juseyo.",
+      "category": "Taxi",
+      "generated_at": "2026-12-16T04:35:14.417676"
+    },
+    {
+      "english": "Could you drive a bit faster?",
+      "korean": "조금만 더 빨리 가주세요.",
+      "transliteration": "Jogeumman deo ppalli gajuseyo.",
+      "category": "Taxi",
+      "generated_at": "2026-12-16T04:35:14.417677"
     }
   ],
-  "last_updated": "2026-12-15T23:51:13.761704"
+  "last_updated": "2026-12-16T04:35:14.417679"
 }
