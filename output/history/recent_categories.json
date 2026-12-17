@@ -2,7 +2,6 @@
   "date": null,
   "last_3_days": [],
   "recent_categories": [
-    "Numbers",
     "Time",
     "Dating",
     "Family",
@@ -26,7 +25,8 @@
     "Taxi",
     "Greetings",
     "Restaurant",
-    "Coffee Shop"
+    "Coffee Shop",
+    "Hotel"
   ],
-  "last_updated": "2026-12-16T19:41:14.427885"
+  "last_updated": "2026-12-17T02:42:26.581269"
 }

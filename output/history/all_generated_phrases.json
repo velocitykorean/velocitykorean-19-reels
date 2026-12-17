@@ -10039,7 +10039,28 @@
       "transliteration": "Cheoeum omaemyeo mwoga jedil masisseoyo",
       "category": "Coffee Shop",
       "generated_at": "2026-12-16T19:41:22.928506"
+    },
+    {
+      "english": "Do you have single rooms available?",
+      "korean": "싱글룸 있어요?",
+      "transliteration": "Singgeolmwo isseoyo?",
+      "category": "Hotel",
+      "generated_at": "2026-12-17T02:42:34.162139"
+    },
+    {
+      "english": "Is parking available for guests?",
+      "korean": "주차는 가능해요?",
+      "transliteration": "Juchaneun ganeunghae yoyo?",
+      "category": "Hotel",
+      "generated_at": "2026-12-17T02:42:34.162151"
+    },
+    {
+      "english": "Can I store my luggage here?",
+      "korean": "짐은 여기 맡길 수 있어요?",
+      "transliteration": "Jimeun yeogi matgil su isseoyo?",
+      "category": "Hotel",
+      "generated_at": "2026-12-17T02:42:34.162153"
     }
   ],
-  "last_updated": "2026-12-16T19:41:22.928508"
+  "last_updated": "2026-12-17T02:42:34.162154"
 }
