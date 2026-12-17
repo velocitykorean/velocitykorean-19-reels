@@ -10081,7 +10081,28 @@
       "transliteration": "I gungmul naemsae jinjja joahyo, mwoyeyo?",
       "category": "Food",
       "generated_at": "2026-12-17T10:34:22.609249"
+    },
+    {
+      "english": "My phone is overheating again, seriously.",
+      "korean": "휴대폰이 또 과열되네요, 진짜요.",
+      "transliteration": "Hyudaeponeun tto gwayeoldeuneuneyo, jinjaiyo.",
+      "category": "Technology",
+      "generated_at": "2026-12-17T16:06:38.871301"
+    },
+    {
+      "english": "The screen flickers, can we fix it?",
+      "korean": "화면이 깜빡여요, 우리 좀 고칠까요?",
+      "transliteration": "Hwamyeon-i kkamppakhaeyo, uri jom gochilkkayo?",
+      "category": "Technology",
+      "generated_at": "2026-12-17T16:06:38.871313"
+    },
+    {
+      "english": "Could you check the Bluetooth connection?",
+      "korean": "블루투스 연결 상태 한번 봐줄래요?",
+      "transliteration": "Beullutuseu yeongyeol sangtae hanbeon bwajulleoyo?",
+      "category": "Technology",
+      "generated_at": "2026-12-17T16:06:38.871315"
     }
   ],
-  "last_updated": "2026-12-17T10:34:22.609251"
+  "last_updated": "2026-12-17T16:06:38.871318"
 }
