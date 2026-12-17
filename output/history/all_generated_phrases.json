@@ -10060,7 +10060,28 @@
       "transliteration": "Jimeun yeogi matgil su isseoyo?",
       "category": "Hotel",
       "generated_at": "2026-12-17T02:42:34.162153"
+    },
+    {
+      "english": "Excuse me, do you have gimbap?",
+      "korean": "실례지만, 김밥 있어요?",
+      "transliteration": "Sillyejiman, gimbap isseoyo?",
+      "category": "Food",
+      "generated_at": "2026-12-17T10:34:22.609232"
+    },
+    {
+      "english": "What kind of noodles do you have today?",
+      "korean": "오늘은 면 뭐 있어요?",
+      "transliteration": "Oneul-eun myeon mwo isseoyo?",
+      "category": "Food",
+      "generated_at": "2026-12-17T10:34:22.609248"
+    },
+    {
+      "english": "This broth smells amazing, what is it?",
+      "korean": "이 국물 냄새 진짜 좋아요, 뭐예요?",
+      "transliteration": "I gungmul naemsae jinjja joahyo, mwoyeyo?",
+      "category": "Food",
+      "generated_at": "2026-12-17T10:34:22.609249"
     }
   ],
-  "last_updated": "2026-12-17T02:42:34.162154"
+  "last_updated": "2026-12-17T10:34:22.609251"
 }
