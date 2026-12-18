@@ -10102,7 +10102,28 @@
       "transliteration": "Beullutuseu yeongyeol sangtae hanbeon bwajulleoyo?",
       "category": "Technology",
       "generated_at": "2026-12-17T16:06:38.871315"
+    },
+    {
+      "english": "I have one more thing to say.",
+      "korean": "한 가지 더 말할 게 있어요.",
+      "transliteration": "Han gaji deo malhal ge isseoyo",
+      "category": "Numbers",
+      "generated_at": "2026-12-18T01:40:27.700898"
+    },
+    {
+      "english": "Wait, I need just one minute.",
+      "korean": "잠깐만요, 한 분만 더요.",
+      "transliteration": "Jamkkanmyeonyo, han buni man deoyo",
+      "category": "Numbers",
+      "generated_at": "2026-12-18T01:40:27.700910"
+    },
+    {
+      "english": "Could you bring two cups, please?",
+      "korean": "두 잔만 가져다주실 수 있어요?",
+      "transliteration": "Du janman gajyeoda jusil su isseoyo",
+      "category": "Numbers",
+      "generated_at": "2026-12-18T01:40:27.700912"
     }
   ],
-  "last_updated": "2026-12-17T16:06:38.871318"
+  "last_updated": "2026-12-18T01:40:27.700914"
 }
