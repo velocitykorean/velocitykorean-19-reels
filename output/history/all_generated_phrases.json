@@ -10123,7 +10123,28 @@
       "transliteration": "Du janman gajyeoda jusil su isseoyo",
       "category": "Numbers",
       "generated_at": "2026-12-18T01:40:27.700912"
+    },
+    {
+      "english": "I feel a little feverish right now.",
+      "korean": "지금 열이 좀 나는 것 같아요.",
+      "transliteration": "Jigeum yeori jom naneun geot gatayo",
+      "category": "Health",
+      "generated_at": "2026-12-18T10:04:31.333157"
+    },
+    {
+      "english": "My throat hurts when I swallow.",
+      "korean": "삼킬 때 목이 많이 아파요.",
+      "transliteration": "Samkil ttae moki mani apayo",
+      "category": "Health",
+      "generated_at": "2026-12-18T10:04:31.333172"
+    },
+    {
+      "english": "I’m feeling dizzy, so please slow down.",
+      "korean": "어지러워서 천천히 해 주세요.",
+      "transliteration": "Eojiryeowoseo cheoncheonhi hae juseyo",
+      "category": "Health",
+      "generated_at": "2026-12-18T10:04:31.333173"
     }
   ],
-  "last_updated": "2026-12-18T01:40:27.700914"
+  "last_updated": "2026-12-18T10:04:31.333175"
 }
