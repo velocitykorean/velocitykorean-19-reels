@@ -10207,7 +10207,28 @@
       "transliteration": "Igeo jaego isseoyo",
       "category": "Shopping",
       "generated_at": "2026-12-19T09:40:07.026536"
+    },
+    {
+      "english": "Cross the street at the crosswalk.",
+      "korean": "횡단보도로 건너세요.",
+      "transliteration": "Hoengdanbodaero geonneoseyo",
+      "category": "Directions",
+      "generated_at": "2026-12-19T15:14:00.633942"
+    },
+    {
+      "english": "Go left, right after the store.",
+      "korean": "가게 바로 옆으로 왼쪽이에요.",
+      "transliteration": "Gagae baro yeop-euro wanjjok-ieyo",
+      "category": "Directions",
+      "generated_at": "2026-12-19T15:14:00.633959"
+    },
+    {
+      "english": "Keep going until you see a bank.",
+      "korean": "은행 보일 때까지 쭉 가세요.",
+      "transliteration": "Eunhaeng bo-il ttaekkaji jjuk gaseyo",
+      "category": "Directions",
+      "generated_at": "2026-12-19T15:14:00.633961"
     }
   ],
-  "last_updated": "2026-12-19T09:40:07.026538"
+  "last_updated": "2026-12-19T15:14:00.633963"
 }
