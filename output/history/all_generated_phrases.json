@@ -10186,7 +10186,28 @@
       "transliteration": "Ohaehaess-eoyo, mianhaeyo",
       "category": "Apologizing",
       "generated_at": "2026-12-19T01:33:18.688251"
+    },
+    {
+      "english": "I’d like to pay by card, please.",
+      "korean": "카드로 결제할게요.",
+      "transliteration": "Kadeuro gyeoljehalgeyo",
+      "category": "Shopping",
+      "generated_at": "2026-12-19T09:40:07.026520"
+    },
+    {
+      "english": "Can I get a receipt, please?",
+      "korean": "영수증 주세요.",
+      "transliteration": "Yeongsujeung juseyo",
+      "category": "Shopping",
+      "generated_at": "2026-12-19T09:40:07.026534"
+    },
+    {
+      "english": "Do you have it in stock?",
+      "korean": "이거 재고 있어요?",
+      "transliteration": "Igeo jaego isseoyo",
+      "category": "Shopping",
+      "generated_at": "2026-12-19T09:40:07.026536"
     }
   ],
-  "last_updated": "2026-12-19T01:33:18.688254"
+  "last_updated": "2026-12-19T09:40:07.026538"
 }
