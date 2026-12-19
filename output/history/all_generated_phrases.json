@@ -10165,7 +10165,28 @@
       "transliteration": "Itt a daldalan geu meogeureo gaja.",
       "category": "Dating",
       "generated_at": "2026-12-18T15:58:58.815501"
+    },
+    {
+      "english": "Sorry, I made a mistake.",
+      "korean": "제가 실수했어요, 죄송해요.",
+      "transliteration": "Jega silsuhaess-eoyo, joesonghaeyo",
+      "category": "Apologizing",
+      "generated_at": "2026-12-19T01:33:18.688229"
+    },
+    {
+      "english": "Sorry, I can’t do that.",
+      "korean": "미안해요, 그건 못 해요.",
+      "transliteration": "Mianhaeyo, geugeon mot haeyo",
+      "category": "Apologizing",
+      "generated_at": "2026-12-19T01:33:18.688249"
+    },
+    {
+      "english": "Sorry, I misunderstood you.",
+      "korean": "오해했어요, 미안해요.",
+      "transliteration": "Ohaehaess-eoyo, mianhaeyo",
+      "category": "Apologizing",
+      "generated_at": "2026-12-19T01:33:18.688251"
     }
   ],
-  "last_updated": "2026-12-18T15:58:58.815503"
+  "last_updated": "2026-12-19T01:33:18.688254"
 }
