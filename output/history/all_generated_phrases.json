@@ -10270,7 +10270,28 @@
       "transliteration": "Han sigan dwi-e mannaja",
       "category": "Time",
       "generated_at": "2026-12-20T09:45:56.625367"
+    },
+    {
+      "english": "Hi, what are you up to?",
+      "korean": "안녕, 지금 뭐 해?",
+      "transliteration": "Annyeong, jigeum mwo hae?",
+      "category": "Friends",
+      "generated_at": "2026-12-20T15:28:16.865815"
+    },
+    {
+      "english": "Long time no see, how have you been?",
+      "korean": "오랜만이네, 잘 지냈어?",
+      "transliteration": "Oraenmaniene, jal jinaesseo?",
+      "category": "Friends",
+      "generated_at": "2026-12-20T15:28:16.865831"
+    },
+    {
+      "english": "I’m really glad you came.",
+      "korean": "와줘서 정말 고마워.",
+      "transliteration": "Wajwoseo jeongmal gomawo.",
+      "category": "Friends",
+      "generated_at": "2026-12-20T15:28:16.865833"
     }
   ],
-  "last_updated": "2026-12-20T09:45:56.625369"
+  "last_updated": "2026-12-20T15:28:16.865834"
 }
