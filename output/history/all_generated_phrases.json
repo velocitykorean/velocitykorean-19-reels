@@ -10228,7 +10228,28 @@
       "transliteration": "Eunhaeng bo-il ttaekkaji jjuk gaseyo",
       "category": "Directions",
       "generated_at": "2026-12-19T15:14:00.633961"
+    },
+    {
+      "english": "I’m grateful for your help, thank you.",
+      "korean": "도와줘서 고마워요, 정말 감사해요.",
+      "transliteration": "Dowa- jwo seo goma wo yo, jeong mal gam sa hae yo",
+      "category": "Emotions",
+      "generated_at": "2026-12-20T01:19:16.613671"
+    },
+    {
+      "english": "I can’t believe this happened to me.",
+      "korean": "이게 진짜 내게 일어나다니.",
+      "transliteration": "I ge jin jja nae ge il eo na da ni",
+      "category": "Emotions",
+      "generated_at": "2026-12-20T01:19:16.613683"
+    },
+    {
+      "english": "I feel nervous, my heart is racing.",
+      "korean": "나 너무 긴장돼요, 심장이 빨리 뛰어요.",
+      "transliteration": "Na neomu jin jang dwae yo, sim jang i ppalli ttwieo yo",
+      "category": "Emotions",
+      "generated_at": "2026-12-20T01:19:16.613684"
     }
   ],
-  "last_updated": "2026-12-19T15:14:00.633963"
+  "last_updated": "2026-12-20T01:19:16.613686"
 }
