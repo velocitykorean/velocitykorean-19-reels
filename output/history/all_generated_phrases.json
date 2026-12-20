@@ -10249,7 +10249,28 @@
       "transliteration": "Na neomu jin jang dwae yo, sim jang i ppalli ttwieo yo",
       "category": "Emotions",
       "generated_at": "2026-12-20T01:19:16.613684"
+    },
+    {
+      "english": "I’ll see you at 8 tonight.",
+      "korean": "오늘 밤 여덟 시에 봐요.",
+      "transliteration": "Oneul bam yeodeol si-e bwayo",
+      "category": "Time",
+      "generated_at": "2026-12-20T09:45:56.625353"
+    },
+    {
+      "english": "The train arrives at 5:20.",
+      "korean": "기차는 다섯 시 이십 분에 와요.",
+      "transliteration": "Gichaneun daseot si isip bun-e wayo",
+      "category": "Time",
+      "generated_at": "2026-12-20T09:45:56.625365"
+    },
+    {
+      "english": "Let’s meet in an hour.",
+      "korean": "한 시간 뒤에 만나자.",
+      "transliteration": "Han sigan dwi-e mannaja",
+      "category": "Time",
+      "generated_at": "2026-12-20T09:45:56.625367"
     }
   ],
-  "last_updated": "2026-12-20T01:19:16.613686"
+  "last_updated": "2026-12-20T09:45:56.625369"
 }
