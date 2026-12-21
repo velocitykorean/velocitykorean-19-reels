@@ -10333,7 +10333,28 @@
       "transliteration": "I gaegae myeot si kkaji haeyo",
       "category": "Travel",
       "generated_at": "2026-12-21T11:13:15.558563"
+    },
+    {
+      "english": "Which gate is my flight leaving from?",
+      "korean": "제 비행기 어디 게이트예요?",
+      "transliteration": "Je bihaenggi eodi geiteu-eyo?",
+      "category": "Airport",
+      "generated_at": "2026-12-21T19:30:31.825111"
+    },
+    {
+      "english": "Can I change seats if I want?",
+      "korean": "좌석 바꿀 수 있어요?",
+      "transliteration": "Jwaseok bakkul su isseoyo?",
+      "category": "Airport",
+      "generated_at": "2026-12-21T19:30:31.825121"
+    },
+    {
+      "english": "Where do I go for baggage claim?",
+      "korean": "짐 찾으러 어디로 가요?",
+      "transliteration": "Jim chatteureo eodiro gayo?",
+      "category": "Airport",
+      "generated_at": "2026-12-21T19:30:31.825123"
     }
   ],
-  "last_updated": "2026-12-21T11:13:15.558564"
+  "last_updated": "2026-12-21T19:30:31.825126"
 }
