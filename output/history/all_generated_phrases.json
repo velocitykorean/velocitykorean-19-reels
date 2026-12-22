@@ -10375,7 +10375,28 @@
       "transliteration": "Gabeowoon biga gok ol geot gatayo",
       "category": "Weather",
       "generated_at": "2026-12-22T03:29:00.928508"
+    },
+    {
+      "english": "I grab water before anything else.",
+      "korean": "일단 물부터 한 잔 마셔요.",
+      "transliteration": "Ildan mulbuteo han jan masyeo yo",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-22T10:49:35.719834"
+    },
+    {
+      "english": "I make my bed properly this morning.",
+      "korean": "오늘 아침에 침대를 바로 정리해요.",
+      "transliteration": "Oneul achime chimdaereul baro jeongnihae yo",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-22T10:49:35.719845"
+    },
+    {
+      "english": "I take a quick shower and rinse.",
+      "korean": "샤워를 짧게 하고 바로 헹궈요.",
+      "transliteration": "Sywoweoreul jjalbke hago baro haengkwo yo",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-22T10:49:35.719847"
     }
   ],
-  "last_updated": "2026-12-22T03:29:00.928510"
+  "last_updated": "2026-12-22T10:49:35.719849"
 }
