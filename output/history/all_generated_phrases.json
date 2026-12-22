@@ -10354,7 +10354,28 @@
       "transliteration": "Jim chatteureo eodiro gayo?",
       "category": "Airport",
       "generated_at": "2026-12-21T19:30:31.825123"
+    },
+    {
+      "english": "The weather feels hot today, wow.",
+      "korean": "오늘 날씨가 진짜 더워요, 진짜.",
+      "transliteration": "Oneul nalssiga jinjja deowoyo, jinjja",
+      "category": "Weather",
+      "generated_at": "2026-12-22T03:29:00.928494"
+    },
+    {
+      "english": "It’s humid today, stay cool.",
+      "korean": "오늘은 습해서 좀 더워요, 조심해요.",
+      "transliteration": "Oneureun seuphaeseo jom deowoyo, josimhaeyo",
+      "category": "Weather",
+      "generated_at": "2026-12-22T03:29:00.928507"
+    },
+    {
+      "english": "A light rain might start soon.",
+      "korean": "가벼운 비가 곧 올 것 같아요.",
+      "transliteration": "Gabeowoon biga gok ol geot gatayo",
+      "category": "Weather",
+      "generated_at": "2026-12-22T03:29:00.928508"
     }
   ],
-  "last_updated": "2026-12-21T19:30:31.825126"
+  "last_updated": "2026-12-22T03:29:00.928510"
 }
