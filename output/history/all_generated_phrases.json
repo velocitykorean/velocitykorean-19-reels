@@ -10438,7 +10438,28 @@
       "transliteration": "Meoli jeongmal jal eoullyeoyo",
       "category": "Compliments",
       "generated_at": "2026-12-23T10:55:46.231496"
+    },
+    {
+      "english": "I need emergency help, please.",
+      "korean": "급하게 도와주세요, 제발.",
+      "transliteration": "Geubhage doayo juseyo, jebal",
+      "category": "Emergency",
+      "generated_at": "2026-12-23T16:54:18.283390"
+    },
+    {
+      "english": "Please call emergency services for me.",
+      "korean": "저 대신 119 불러주세요.",
+      "transliteration": "Jeo daesin 119 bulleojuseyo",
+      "category": "Emergency",
+      "generated_at": "2026-12-23T16:54:18.283401"
+    },
+    {
+      "english": "Call an ambulance, I’m hurt.",
+      "korean": "구급차 불러줘요, 다쳤어요.",
+      "transliteration": "Gugeupcha bulleojwoyo, datchyeosseoyo",
+      "category": "Emergency",
+      "generated_at": "2026-12-23T16:54:18.283403"
     }
   ],
-  "last_updated": "2026-12-23T10:55:46.231498"
+  "last_updated": "2026-12-23T16:54:18.283405"
 }
