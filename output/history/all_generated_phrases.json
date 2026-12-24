@@ -10480,7 +10480,28 @@
       "transliteration": "Dareun siganeuro hal su isseoyo?",
       "category": "Work",
       "generated_at": "2026-12-24T02:53:43.204120"
+    },
+    {
+      "english": "Hi, can I quickly check something?",
+      "korean": "안녕하세요, 잠깐만 확인해도 될까요?",
+      "transliteration": "Annyeonghaseyo, jamkkanman hwaginhaedo doelkkayo",
+      "category": "Business",
+      "generated_at": "2026-12-24T10:57:00.152141"
+    },
+    {
+      "english": "Thanks, I got your message.",
+      "korean": "고마워요, 메시지 확인했어요.",
+      "transliteration": "Gomawoyo, mesiji hwaginhaesseoyo",
+      "category": "Business",
+      "generated_at": "2026-12-24T10:57:00.152152"
+    },
+    {
+      "english": "Let’s see where we stand right now.",
+      "korean": "지금 상황, 한번 확인해볼게요.",
+      "transliteration": "Jigeum sanghwang, hanbe hwaginhaebolgeyo",
+      "category": "Business",
+      "generated_at": "2026-12-24T10:57:00.152154"
     }
   ],
-  "last_updated": "2026-12-24T02:53:43.204122"
+  "last_updated": "2026-12-24T10:57:00.152156"
 }
