@@ -10459,7 +10459,28 @@
       "transliteration": "Gugeupcha bulleojwoyo, datchyeosseoyo",
       "category": "Emergency",
       "generated_at": "2026-12-23T16:54:18.283403"
+    },
+    {
+      "english": "Excuse me, where is this street?",
+      "korean": "저기요, 이 길 어디예요?",
+      "transliteration": "Jeogiyo, i gil eodieyo?",
+      "category": "Work",
+      "generated_at": "2026-12-24T02:53:43.204107"
+    },
+    {
+      "english": "I can’t hear you well, sorry.",
+      "korean": "잘 안 들려요, 죄송해요.",
+      "transliteration": "Jal an deullyeoyo, joesonghaeyo.",
+      "category": "Work",
+      "generated_at": "2026-12-24T02:53:43.204118"
+    },
+    {
+      "english": "Can we switch to a different time?",
+      "korean": "다른 시간으로 할 수 있어요?",
+      "transliteration": "Dareun siganeuro hal su isseoyo?",
+      "category": "Work",
+      "generated_at": "2026-12-24T02:53:43.204120"
     }
   ],
-  "last_updated": "2026-12-23T16:54:18.283405"
+  "last_updated": "2026-12-24T02:53:43.204122"
 }
