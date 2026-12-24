@@ -10501,7 +10501,28 @@
       "transliteration": "Jigeum sanghwang, hanbe hwaginhaebolgeyo",
       "category": "Business",
       "generated_at": "2026-12-24T10:57:00.152154"
+    },
+    {
+      "english": "Are we having a test today?",
+      "korean": "오늘 시험 있어요?",
+      "transliteration": "Oneul siheom isseoyo?",
+      "category": "School",
+      "generated_at": "2026-12-24T16:53:29.725488"
+    },
+    {
+      "english": "Which subject is next, then?",
+      "korean": "그다음 과목 뭐예요?",
+      "transliteration": "Geudaeum gwamok mwoyeyo?",
+      "category": "School",
+      "generated_at": "2026-12-24T16:53:29.725504"
+    },
+    {
+      "english": "I’m late, sorry.",
+      "korean": "늦어서 죄송해요.",
+      "transliteration": "Neujeoseo joesonghaeyo.",
+      "category": "School",
+      "generated_at": "2026-12-24T16:53:29.725506"
     }
   ],
-  "last_updated": "2026-12-24T10:57:00.152156"
+  "last_updated": "2026-12-24T16:53:29.725508"
 }
