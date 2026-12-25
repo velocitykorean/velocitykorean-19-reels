@@ -10522,7 +10522,28 @@
       "transliteration": "Neujeoseo joesonghaeyo.",
       "category": "School",
       "generated_at": "2026-12-24T16:53:29.725506"
+    },
+    {
+      "english": "Hey, you’re here. How’s it going?",
+      "korean": "어, 여기 있네. 잘 지냈어?",
+      "transliteration": "Eo, yeogi itne. Jal jinaesseo?",
+      "category": "Small Talk",
+      "generated_at": "2026-12-25T02:44:32.959610"
+    },
+    {
+      "english": "I just grabbed a coffee. Want one?",
+      "korean": "나 커피 하나 사왔어. 너도 마실래?",
+      "transliteration": "Na keopi hana saawasseo. Neodo masillae?",
+      "category": "Small Talk",
+      "generated_at": "2026-12-25T02:44:32.959625"
+    },
+    {
+      "english": "That song, I keep listening to it.",
+      "korean": "그 노래 자꾸 듣게 돼.",
+      "transliteration": "Geu norae jakku deutge dwae.",
+      "category": "Small Talk",
+      "generated_at": "2026-12-25T02:44:32.959626"
     }
   ],
-  "last_updated": "2026-12-24T16:53:29.725508"
+  "last_updated": "2026-12-25T02:44:32.959628"
 }
