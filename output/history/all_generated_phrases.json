@@ -10564,7 +10564,28 @@
       "transliteration": "Hyeongje jame-deureun jal jinaeyo",
       "category": "Family",
       "generated_at": "2026-12-25T11:07:14.997930"
+    },
+    {
+      "english": "Hi, are you available for a ride?",
+      "korean": "안녕하세요, 지금 택시 있어요?",
+      "transliteration": "Annyeonghaseyo, jigeum taeksi isseoyo?",
+      "category": "Taxi",
+      "generated_at": "2026-12-25T16:53:40.184674"
+    },
+    {
+      "english": "Could you take me to the hospital?",
+      "korean": "병원으로 좀 데려다 주세요.",
+      "transliteration": "Byeongwon-euro jom deryeoda juseyo.",
+      "category": "Taxi",
+      "generated_at": "2026-12-25T16:53:40.184687"
+    },
+    {
+      "english": "Please stop near the entrance.",
+      "korean": "입구 근처에서 세워 주세요.",
+      "transliteration": "Ipgu geuncheoeseo sewo juseyo.",
+      "category": "Taxi",
+      "generated_at": "2026-12-25T16:53:40.184688"
     }
   ],
-  "last_updated": "2026-12-25T11:07:14.997932"
+  "last_updated": "2026-12-25T16:53:40.184690"
 }
