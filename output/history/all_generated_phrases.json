@@ -10543,7 +10543,28 @@
       "transliteration": "Geu norae jakku deutge dwae.",
       "category": "Small Talk",
       "generated_at": "2026-12-25T02:44:32.959626"
+    },
+    {
+      "english": "Is your dad home right now?",
+      "korean": "지금 아버지 집에 계세요?",
+      "transliteration": "Jigeum abeojji jibe ggyeseoyo",
+      "category": "Family",
+      "generated_at": "2026-12-25T11:07:14.997915"
+    },
+    {
+      "english": "Your mom sounds busy lately, right?",
+      "korean": "요즘 어머니 바쁘신가 봐요.",
+      "transliteration": "Yojeum eomeoni bappusinhga bwayo",
+      "category": "Family",
+      "generated_at": "2026-12-25T11:07:14.997928"
+    },
+    {
+      "english": "Are your siblings doing okay?",
+      "korean": "형제자매들은 잘 지내요?",
+      "transliteration": "Hyeongje jame-deureun jal jinaeyo",
+      "category": "Family",
+      "generated_at": "2026-12-25T11:07:14.997930"
     }
   ],
-  "last_updated": "2026-12-25T02:44:32.959628"
+  "last_updated": "2026-12-25T11:07:14.997932"
 }
