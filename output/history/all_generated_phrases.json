@@ -10606,7 +10606,28 @@
       "transliteration": "Deudieo watne, bangaweo!",
       "category": "Greetings",
       "generated_at": "2026-12-26T02:32:10.620207"
+    },
+    {
+      "english": "Could we sit near the window?",
+      "korean": "창가 자리로 해주실 수 있어요?",
+      "transliteration": "Changga jariro haejusil su isseoyo?",
+      "category": "Restaurant",
+      "generated_at": "2026-12-26T10:38:24.981188"
+    },
+    {
+      "english": "Do you have English menus?",
+      "korean": "영어 메뉴도 있어요?",
+      "transliteration": "Yeong-eo menu do isseoyo?",
+      "category": "Restaurant",
+      "generated_at": "2026-12-26T10:38:24.981199"
+    },
+    {
+      "english": "What comes with this dish?",
+      "korean": "이거 같이 나오는 게 뭐예요?",
+      "transliteration": "Igeo gachi nanoneun ge mwoeyo?",
+      "category": "Restaurant",
+      "generated_at": "2026-12-26T10:38:24.981200"
     }
   ],
-  "last_updated": "2026-12-26T02:32:10.620209"
+  "last_updated": "2026-12-26T10:38:24.981202"
 }
