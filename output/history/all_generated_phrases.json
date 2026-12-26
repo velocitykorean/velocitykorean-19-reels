@@ -10585,7 +10585,28 @@
       "transliteration": "Ipgu geuncheoeseo sewo juseyo.",
       "category": "Taxi",
       "generated_at": "2026-12-25T16:53:40.184688"
+    },
+    {
+      "english": "Hi there, ready to learn Korean?",
+      "korean": "안녕, 오늘 한국어 좀 해볼까?",
+      "transliteration": "Annyeong, oneul hangukeo jom haebolkka?",
+      "category": "Greetings",
+      "generated_at": "2026-12-26T02:32:10.620190"
+    },
+    {
+      "english": "Welcome! Let’s start from here.",
+      "korean": "어서 와요, 여기서 시작해요.",
+      "transliteration": "Eoseo wayo, yeogiseo sijakhaeyo.",
+      "category": "Greetings",
+      "generated_at": "2026-12-26T02:32:10.620205"
+    },
+    {
+      "english": "Hey! You’re here at last.",
+      "korean": "드디어 왔네, 반가워!",
+      "transliteration": "Deudieo watne, bangaweo!",
+      "category": "Greetings",
+      "generated_at": "2026-12-26T02:32:10.620207"
     }
   ],
-  "last_updated": "2026-12-25T16:53:40.184690"
+  "last_updated": "2026-12-26T02:32:10.620209"
 }
