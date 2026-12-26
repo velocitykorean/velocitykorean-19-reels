@@ -10627,7 +10627,28 @@
       "transliteration": "Igeo gachi nanoneun ge mwoeyo?",
       "category": "Restaurant",
       "generated_at": "2026-12-26T10:38:24.981200"
+    },
+    {
+      "english": "I’m hungry, what do you have?",
+      "korean": "배고파요, 오늘 뭐 있어요?",
+      "transliteration": "Baego payo, oneul mwo isseoyo?",
+      "category": "Food",
+      "generated_at": "2026-12-26T15:56:33.261591"
+    },
+    {
+      "english": "Do you have rice bowls today, please?",
+      "korean": "오늘 덮밥 있어요?",
+      "transliteration": "Oneul deopbap isseoyo?",
+      "category": "Food",
+      "generated_at": "2026-12-26T15:56:33.261601"
+    },
+    {
+      "english": "Can I get a side of kimchi?",
+      "korean": "김치 좀 따로 주세요.",
+      "transliteration": "Kimchi jom ttaro juseyo.",
+      "category": "Food",
+      "generated_at": "2026-12-26T15:56:33.261603"
     }
   ],
-  "last_updated": "2026-12-26T10:38:24.981202"
+  "last_updated": "2026-12-26T15:56:33.261605"
 }
