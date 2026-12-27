@@ -10648,7 +10648,28 @@
       "transliteration": "Kimchi jom ttaro juseyo.",
       "category": "Food",
       "generated_at": "2026-12-26T15:56:33.261603"
+    },
+    {
+      "english": "The app keeps crashing, what should I do?",
+      "korean": "앱이 자꾸 꺼져요, 뭐가 문제일까요?",
+      "transliteration": "Aebgi jakkku kkeojyeoyo, mwoga munjeilkkayo?",
+      "category": "Technology",
+      "generated_at": "2026-12-27T01:48:22.985957"
+    },
+    {
+      "english": "My headphones won't connect to my phone.",
+      "korean": "이어폰이 휴대폰이랑 연결이 안 돼요.",
+      "transliteration": "Ieophon-i hyudaepon-i-rang yeongyeori an dwaeyo.",
+      "category": "Technology",
+      "generated_at": "2026-12-27T01:48:22.985966"
+    },
+    {
+      "english": "My storage is full, I need space.",
+      "korean": "저장공간이 꽉 찼어요, 좀 비워야 해요.",
+      "transliteration": "Jeo janggonggan-i kkwak chas-sseoyo, jom biweoya haeyo.",
+      "category": "Technology",
+      "generated_at": "2026-12-27T01:48:22.985968"
     }
   ],
-  "last_updated": "2026-12-26T15:56:33.261605"
+  "last_updated": "2026-12-27T01:48:22.985969"
 }
