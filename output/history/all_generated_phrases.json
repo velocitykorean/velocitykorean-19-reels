@@ -10669,7 +10669,28 @@
       "transliteration": "Jeo janggonggan-i kkwak chas-sseoyo, jom biweoya haeyo.",
       "category": "Technology",
       "generated_at": "2026-12-27T01:48:22.985968"
+    },
+    {
+      "english": "I’ve got six tickets total.",
+      "korean": "표 여섯 장 있어요.",
+      "transliteration": "Pyo yeoseot jang isseoyo",
+      "category": "Numbers",
+      "generated_at": "2026-12-27T10:44:22.327538"
+    },
+    {
+      "english": "Let me get seven, please.",
+      "korean": "일곱 개로 주세요.",
+      "transliteration": "Ilgop gaero juseyo",
+      "category": "Numbers",
+      "generated_at": "2026-12-27T10:44:22.327551"
+    },
+    {
+      "english": "Can you take eight steps?",
+      "korean": "여덟 걸음만 걸어줘요.",
+      "transliteration": "Yeodeol georeumman georeojwoyo",
+      "category": "Numbers",
+      "generated_at": "2026-12-27T10:44:22.327553"
     }
   ],
-  "last_updated": "2026-12-27T01:48:22.985969"
+  "last_updated": "2026-12-27T10:44:22.327555"
 }
