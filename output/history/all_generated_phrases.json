@@ -10690,7 +10690,28 @@
       "transliteration": "Yeodeol georeumman georeojwoyo",
       "category": "Numbers",
       "generated_at": "2026-12-27T10:44:22.327553"
+    },
+    {
+      "english": "I’d love to see you tonight.",
+      "korean": "오늘 밤에 꼭 보고 싶어요.",
+      "transliteration": "Oneul bam-e kko bo-go sipeoyo",
+      "category": "Dating",
+      "generated_at": "2026-12-27T16:40:36.456678"
+    },
+    {
+      "english": "Are you free sometime this week?",
+      "korean": "이번 주에 시간 있어요?",
+      "transliteration": "Ibeon ju-e sigan iss-eoyo",
+      "category": "Dating",
+      "generated_at": "2026-12-27T16:40:36.456692"
+    },
+    {
+      "english": "Let’s do something fun together.",
+      "korean": "우리 같이 재밌는 거 해요.",
+      "transliteration": "Uri gachi jaemit-neun geo haeyo",
+      "category": "Dating",
+      "generated_at": "2026-12-27T16:40:36.456694"
     }
   ],
-  "last_updated": "2026-12-27T10:44:22.327555"
+  "last_updated": "2026-12-27T16:40:36.456696"
 }
