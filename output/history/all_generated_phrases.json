@@ -10753,7 +10753,28 @@
       "transliteration": "Cheoncheonhi malhaejusil su isseoyo",
       "category": "Introductions",
       "generated_at": "2026-12-28T12:28:43.766684"
+    },
+    {
+      "english": "I need a gift for my friend.",
+      "korean": "친구 선물 하나 찾아요.",
+      "transliteration": "Chingu seonmul hana chajayo",
+      "category": "Shopping",
+      "generated_at": "2026-12-28T20:23:07.976983"
+    },
+    {
+      "english": "Can I see these in person?",
+      "korean": "이거 직접 볼 수 있어요?",
+      "transliteration": "Igeo jikjeob bol su isseoyo",
+      "category": "Shopping",
+      "generated_at": "2026-12-28T20:23:07.976994"
+    },
+    {
+      "english": "Do you have it in black?",
+      "korean": "이거 검정색 있어요?",
+      "transliteration": "Igeo geomjeongsaek isseoyo",
+      "category": "Shopping",
+      "generated_at": "2026-12-28T20:23:07.976996"
     }
   ],
-  "last_updated": "2026-12-28T12:28:43.766686"
+  "last_updated": "2026-12-28T20:23:07.976998"
 }
