@@ -10711,7 +10711,28 @@
       "transliteration": "Uri gachi jaemit-neun geo haeyo",
       "category": "Dating",
       "generated_at": "2026-12-27T16:40:36.456694"
+    },
+    {
+      "english": "Sorry, I’m in your way right now.",
+      "korean": "죄송해요, 지금 길을 막았네요.",
+      "transliteration": "Joesonghaeyo, jigeum gireul makasseumnyeyo",
+      "category": "Apologizing",
+      "generated_at": "2026-12-28T02:19:22.390060"
+    },
+    {
+      "english": "Sorry, I was late today, didn’t mean.",
+      "korean": "미안해요, 오늘 늦었어요. 의도는 아니었어요.",
+      "transliteration": "Mianhaeyo, oneul neujasseoyo. Uido-neun anieosseoyo",
+      "category": "Apologizing",
+      "generated_at": "2026-12-28T02:19:22.390073"
+    },
+    {
+      "english": "Sorry, I spilled a little by accident.",
+      "korean": "죄송해요, 방금 조금 쏟았어요.",
+      "transliteration": "Joesonghaeyo, banggeum jogeum ssoichasseoyo",
+      "category": "Apologizing",
+      "generated_at": "2026-12-28T02:19:22.390075"
     }
   ],
-  "last_updated": "2026-12-27T16:40:36.456696"
+  "last_updated": "2026-12-28T02:19:22.390077"
 }
