@@ -10732,7 +10732,28 @@
       "transliteration": "Joesonghaeyo, banggeum jogeum ssoichasseoyo",
       "category": "Apologizing",
       "generated_at": "2026-12-28T02:19:22.390075"
+    },
+    {
+      "english": "Hello, can you help me a bit?",
+      "korean": "안녕하세요, 조금만 도와주실 수 있어요?",
+      "transliteration": "Annyeonghaseyo, jogeumman dowajusil su isseoyo",
+      "category": "Introductions",
+      "generated_at": "2026-12-28T12:28:43.766672"
+    },
+    {
+      "english": "I’m trying to practice Korean today.",
+      "korean": "오늘 한국어 연습해보려고 왔어요.",
+      "transliteration": "Oneul hangugeo yeonseubhaerogyo watseoyo",
+      "category": "Introductions",
+      "generated_at": "2026-12-28T12:28:43.766682"
+    },
+    {
+      "english": "Could we speak slowly, please?",
+      "korean": "천천히 말해주실 수 있어요?",
+      "transliteration": "Cheoncheonhi malhaejusil su isseoyo",
+      "category": "Introductions",
+      "generated_at": "2026-12-28T12:28:43.766684"
     }
   ],
-  "last_updated": "2026-12-28T02:19:22.390077"
+  "last_updated": "2026-12-28T12:28:43.766686"
 }
