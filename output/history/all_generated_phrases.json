@@ -10816,7 +10816,28 @@
       "transliteration": "Oenjok charloro gyesok ga juseyo.",
       "category": "Directions",
       "generated_at": "2026-12-29T11:41:23.049716"
+    },
+    {
+      "english": "Do I need an ID to check in?",
+      "korean": "체크인할 때 신분증 필요해요?",
+      "transliteration": "Chekeu-inhal ttae sinbunjeung pilyohaeyo",
+      "category": "Hotel",
+      "generated_at": "2026-12-29T17:35:35.892184"
+    },
+    {
+      "english": "Where can I get breakfast in the morning?",
+      "korean": "아침에 아침식사는 어디서 해요?",
+      "transliteration": "Achim-e achimsiksa-neun eodi-seo haeyo",
+      "category": "Hotel",
+      "generated_at": "2026-12-29T17:35:35.892202"
+    },
+    {
+      "english": "Is there a gym I can use?",
+      "korean": "헬스장 이용할 수 있어요?",
+      "transliteration": "Helseujang yongyonghal su isseoyo",
+      "category": "Hotel",
+      "generated_at": "2026-12-29T17:35:35.892204"
     }
   ],
-  "last_updated": "2026-12-29T11:41:23.049718"
+  "last_updated": "2026-12-29T17:35:35.892206"
 }
