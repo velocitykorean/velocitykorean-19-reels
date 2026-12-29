@@ -10774,7 +10774,28 @@
       "transliteration": "Igeo geomjeongsaek isseoyo",
       "category": "Shopping",
       "generated_at": "2026-12-28T20:23:07.976996"
+    },
+    {
+      "english": "I feel a headache coming on.",
+      "korean": "두통이 오는 것 같아요.",
+      "transliteration": "Dутонги омнын 것 гат아요",
+      "category": "Health",
+      "generated_at": "2026-12-29T04:22:11.868263"
+    },
+    {
+      "english": "My nose is really stuffy today.",
+      "korean": "오늘 코가 너무 막혔어요.",
+      "transliteration": "Oneul kоga neomu makhyeosseoyo",
+      "category": "Health",
+      "generated_at": "2026-12-29T04:22:11.868276"
+    },
+    {
+      "english": "I’m coughing a lot lately.",
+      "korean": "요즘 기침을 자주 해요.",
+      "transliteration": "Yojeum gichimeul jaju haeyo",
+      "category": "Health",
+      "generated_at": "2026-12-29T04:22:11.868277"
     }
   ],
-  "last_updated": "2026-12-28T20:23:07.976998"
+  "last_updated": "2026-12-29T04:22:11.868279"
 }
