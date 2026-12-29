@@ -10795,7 +10795,28 @@
       "transliteration": "Yojeum gichimeul jaju haeyo",
       "category": "Health",
       "generated_at": "2026-12-29T04:22:11.868277"
+    },
+    {
+      "english": "Walk straight a little, then stop.",
+      "korean": "좀 곧게 가다가, 여기서 멈춰요.",
+      "transliteration": "Jom godge 가다가, yeogiseo meomchweoyo.",
+      "category": "Directions",
+      "generated_at": "2026-12-29T11:41:23.049704"
+    },
+    {
+      "english": "Go right at the next intersection.",
+      "korean": "다음 교차로에서 오른쪽으로 가요.",
+      "transliteration": "Daeum gyocjaroeseo oreunjjok-euro gayo.",
+      "category": "Directions",
+      "generated_at": "2026-12-29T11:41:23.049714"
+    },
+    {
+      "english": "Keep to the left lane, please.",
+      "korean": "왼쪽 차로로 계속 가 주세요.",
+      "transliteration": "Oenjok charloro gyesok ga juseyo.",
+      "category": "Directions",
+      "generated_at": "2026-12-29T11:41:23.049716"
     }
   ],
-  "last_updated": "2026-12-29T04:22:11.868279"
+  "last_updated": "2026-12-29T11:41:23.049718"
 }
