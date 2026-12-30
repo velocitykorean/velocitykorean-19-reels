@@ -10858,7 +10858,28 @@
       "transliteration": "Jigeum jamkkan yaegi hal sigan isseo",
       "category": "Friends",
       "generated_at": "2026-12-30T02:56:30.750442"
+    },
+    {
+      "english": "I practice Korean phrases every morning.",
+      "korean": "아침마다 한국어 표현 연습해요.",
+      "transliteration": "Achimamada hangug-eo pyo-hyeon yeonseubhaeyo",
+      "category": "Hobbies",
+      "generated_at": "2026-12-30T11:16:35.316747"
+    },
+    {
+      "english": "I sketch little ideas on weekends.",
+      "korean": "주말마다 작은 아이디어를 스케치해요.",
+      "transliteration": "Jumalmada jageun aidi-eoreul seukechihaeyo",
+      "category": "Hobbies",
+      "generated_at": "2026-12-30T11:16:35.316762"
+    },
+    {
+      "english": "I ride my bike to clear my mind.",
+      "korean": "자전거 타고 머리 식혀요.",
+      "transliteration": "Jajeongeo tado meori sikyeobwaeyo",
+      "category": "Hobbies",
+      "generated_at": "2026-12-30T11:16:35.316764"
     }
   ],
-  "last_updated": "2026-12-30T02:56:30.750444"
+  "last_updated": "2026-12-30T11:16:35.316766"
 }
