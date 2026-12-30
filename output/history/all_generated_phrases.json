@@ -10879,7 +10879,28 @@
       "transliteration": "Jajeongeo tado meori sikyeobwaeyo",
       "category": "Hobbies",
       "generated_at": "2026-12-30T11:16:35.316764"
+    },
+    {
+      "english": "I’ll see you tomorrow morning, okay?",
+      "korean": "내일 아침에 봐요, 알겠죠?",
+      "transliteration": "Naeil achime bwayo, algesjyo?",
+      "category": "Time",
+      "generated_at": "2026-12-30T17:21:10.972288"
+    },
+    {
+      "english": "It’s almost ten, so hurry.",
+      "korean": "열 시 다 됐으니, 빨리 가요.",
+      "transliteration": "Yeol si da doeseuni, ppalri gayo.",
+      "category": "Time",
+      "generated_at": "2026-12-30T17:21:10.972299"
+    },
+    {
+      "english": "Let’s start at seven sharp.",
+      "korean": "일곱 시 정각에 시작하자.",
+      "transliteration": "Ilgop si jeonggage sijakaja.",
+      "category": "Time",
+      "generated_at": "2026-12-30T17:21:10.972300"
     }
   ],
-  "last_updated": "2026-12-30T11:16:35.316766"
+  "last_updated": "2026-12-30T17:21:10.972302"
 }
