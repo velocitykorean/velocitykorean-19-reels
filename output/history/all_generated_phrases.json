@@ -10837,7 +10837,28 @@
       "transliteration": "Helseujang yongyonghal su isseoyo",
       "category": "Hotel",
       "generated_at": "2026-12-29T17:35:35.892204"
+    },
+    {
+      "english": "Nice to see you again, honestly.",
+      "korean": "다시 보니까 반갑네, 정말.",
+      "transliteration": "Dasi bonikka bangapseo, jeongmal",
+      "category": "Friends",
+      "generated_at": "2026-12-30T02:56:30.750430"
+    },
+    {
+      "english": "What are we doing after this?",
+      "korean": "이제 끝나면 우리 뭐 해?",
+      "transliteration": "Ije kkeunamyeon uri mwo hae",
+      "category": "Friends",
+      "generated_at": "2026-12-30T02:56:30.750441"
+    },
+    {
+      "english": "Do you have time to talk now?",
+      "korean": "지금 잠깐 얘기할 시간 있어?",
+      "transliteration": "Jigeum jamkkan yaegi hal sigan isseo",
+      "category": "Friends",
+      "generated_at": "2026-12-30T02:56:30.750442"
     }
   ],
-  "last_updated": "2026-12-29T17:35:35.892206"
+  "last_updated": "2026-12-30T02:56:30.750444"
 }
