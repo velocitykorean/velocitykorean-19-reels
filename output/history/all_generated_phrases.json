@@ -10942,7 +10942,28 @@
       "transliteration": "Keoteon chyeoseo haetbit jom deulyeo yo",
       "category": "Daily Routine",
       "generated_at": "2026-12-31T11:36:21.866848"
+    },
+    {
+      "english": "I’m grateful, you really helped me.",
+      "korean": "진짜 도움 됐어요, 고마워요.",
+      "transliteration": "Jinjjya dombyeong doess-eoyo, gomawoyo.",
+      "category": "Emotions",
+      "generated_at": "2026-12-31T17:33:11.280043"
+    },
+    {
+      "english": "I’m touched by your kindness.",
+      "korean": "정말 마음이 따뜻해졌어요.",
+      "transliteration": "Jeongmal maeumi ttatteuthyeojyeosseo-yo.",
+      "category": "Emotions",
+      "generated_at": "2026-12-31T17:33:11.280057"
+    },
+    {
+      "english": "I feel proud of myself today.",
+      "korean": "오늘은 제가 좀 뿌듯해요.",
+      "transliteration": "Oneul-eun jega jom pputtu-seoyo.",
+      "category": "Emotions",
+      "generated_at": "2026-12-31T17:33:11.280059"
     }
   ],
-  "last_updated": "2026-12-31T11:36:21.866850"
+  "last_updated": "2026-12-31T17:33:11.280061"
 }
