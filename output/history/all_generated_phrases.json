@@ -10900,7 +10900,28 @@
       "transliteration": "Ilgop si jeonggage sijakaja.",
       "category": "Time",
       "generated_at": "2026-12-30T17:21:10.972300"
+    },
+    {
+      "english": "One Americano, please, not too strong.",
+      "korean": "아메리카노 하나요, 너무 진하지 않게요.",
+      "transliteration": "Am_erikano hana-yo, neomu jinaji anke-yo",
+      "category": "Coffee Shop",
+      "generated_at": "2026-12-31T02:57:39.734951"
+    },
+    {
+      "english": "Can I switch to soy milk instead?",
+      "korean": "두유로 바꿔 주실 수 있어요?",
+      "transliteration": "Duyu-ro bakkwo jusil su isseoyo",
+      "category": "Coffee Shop",
+      "generated_at": "2026-12-31T02:57:39.734965"
+    },
+    {
+      "english": "Is there a vanilla option today?",
+      "korean": "오늘 바닐라 맛 있어요?",
+      "transliteration": "Oneul banilla mat isseoyo",
+      "category": "Coffee Shop",
+      "generated_at": "2026-12-31T02:57:39.734969"
     }
   ],
-  "last_updated": "2026-12-30T17:21:10.972302"
+  "last_updated": "2026-12-31T02:57:39.734971"
 }
