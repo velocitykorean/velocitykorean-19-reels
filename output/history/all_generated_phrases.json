@@ -10921,7 +10921,28 @@
       "transliteration": "Oneul banilla mat isseoyo",
       "category": "Coffee Shop",
       "generated_at": "2026-12-31T02:57:39.734969"
+    },
+    {
+      "english": "I turn off my alarm and smile.",
+      "korean": "알람 끄고 잠깐 웃어요.",
+      "transliteration": "Allam kkeugo jamkkkan usseo yo",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-31T11:36:21.866830"
+    },
+    {
+      "english": "I sit up slowly, still sleepy.",
+      "korean": "살짝 천천히 일어나요, 아직 졸려요.",
+      "transliteration": "Salkan cheoncheonhi il-eona yo, ajik jolryeoyo",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-31T11:36:21.866846"
+    },
+    {
+      "english": "I open the curtains to light up.",
+      "korean": "커튼 쳐서 햇빛 좀 들여요.",
+      "transliteration": "Keoteon chyeoseo haetbit jom deulyeo yo",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-31T11:36:21.866848"
     }
   ],
-  "last_updated": "2026-12-31T02:57:39.734971"
+  "last_updated": "2026-12-31T11:36:21.866850"
 }
