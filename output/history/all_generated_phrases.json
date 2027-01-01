@@ -10984,7 +10984,28 @@
       "transliteration": "Yeogi geunchore hwajangsil isseoyo?",
       "category": "Travel",
       "generated_at": "2027-01-01T03:03:20.496053"
+    },
+    {
+      "english": "You look really sharp today.",
+      "korean": "오늘 진짜 멋있어요.",
+      "transliteration": "Oneul jinja meosisseoyo",
+      "category": "Compliments",
+      "generated_at": "2027-01-01T17:46:49.064358"
+    },
+    {
+      "english": "Your outfit looks great on you.",
+      "korean": "옷이 정말 잘 어울려요.",
+      "transliteration": "Osi jinjja jal eoullyeoyo",
+      "category": "Compliments",
+      "generated_at": "2027-01-01T17:46:49.064375"
+    },
+    {
+      "english": "I love your confident vibe.",
+      "korean": "자신감 있는 느낌 정말 좋아요.",
+      "transliteration": "Jasin gam inneun neukkim jinjja joayo",
+      "category": "Compliments",
+      "generated_at": "2027-01-01T17:46:49.064376"
     }
   ],
-  "last_updated": "2027-01-01T03:03:20.496055"
+  "last_updated": "2027-01-01T17:46:49.064378"
 }
