@@ -10963,7 +10963,28 @@
       "transliteration": "Oneul-eun jega jom pputtu-seoyo.",
       "category": "Emotions",
       "generated_at": "2026-12-31T17:33:11.280059"
+    },
+    {
+      "english": "Excuse me, is this line right?",
+      "korean": "저기요, 이 줄 맞아요?",
+      "transliteration": "Jeogiyo, i jjul majayo?",
+      "category": "Travel",
+      "generated_at": "2027-01-01T03:03:20.496039"
+    },
+    {
+      "english": "Where can I buy a SIM card?",
+      "korean": "유심은 어디서 살 수 있어요?",
+      "transliteration": "Yusimeun eodieseo sal su isseoyo?",
+      "category": "Travel",
+      "generated_at": "2027-01-01T03:03:20.496050"
+    },
+    {
+      "english": "Is there a restroom near here?",
+      "korean": "여기 근처에 화장실 있어요?",
+      "transliteration": "Yeogi geunchore hwajangsil isseoyo?",
+      "category": "Travel",
+      "generated_at": "2027-01-01T03:03:20.496053"
     }
   ],
-  "last_updated": "2026-12-31T17:33:11.280061"
+  "last_updated": "2027-01-01T03:03:20.496055"
 }
