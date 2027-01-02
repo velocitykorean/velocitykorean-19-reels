@@ -11026,7 +11026,28 @@
       "transliteration": "일단 만나고 나서 정하자.",
       "category": "Making Plans",
       "generated_at": "2027-01-02T02:51:13.090940"
+    },
+    {
+      "english": "I think I broke my arm.",
+      "korean": "팔이 부러진 것 같아요.",
+      "transliteration": "Pareui buleojin geot gatayo",
+      "category": "Emergency",
+      "generated_at": "2027-01-02T16:39:58.425232"
+    },
+    {
+      "english": "I burned myself, it hurts bad.",
+      "korean": "화상 입었어요, 너무 아파요.",
+      "transliteration": "Hwasang ibeosseoyo, neomu apayo",
+      "category": "Emergency",
+      "generated_at": "2027-01-02T16:39:58.425245"
+    },
+    {
+      "english": "I’m bleeding, please help me.",
+      "korean": "피가 나요, 도와주세요.",
+      "transliteration": "Piga nayo, dowajuseyo",
+      "category": "Emergency",
+      "generated_at": "2027-01-02T16:39:58.425246"
     }
   ],
-  "last_updated": "2027-01-02T02:51:13.090942"
+  "last_updated": "2027-01-02T16:39:58.425248"
 }
