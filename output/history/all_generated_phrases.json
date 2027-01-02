@@ -11005,7 +11005,28 @@
       "transliteration": "Jasin gam inneun neukkim jinjja joayo",
       "category": "Compliments",
       "generated_at": "2027-01-01T17:46:49.064376"
+    },
+    {
+      "english": "I’ll draft a simple schedule for us.",
+      "korean": "제가 일정 간단히 짜볼게요.",
+      "transliteration": "제가 일정 간단히 짜볼게요.",
+      "category": "Making Plans",
+      "generated_at": "2027-01-02T02:51:13.090924"
+    },
+    {
+      "english": "Let’s pick a day and lock it in.",
+      "korean": "날짜 정해서 바로 잡아요.",
+      "transliteration": "날짜 정해서 바로 잡아요.",
+      "category": "Making Plans",
+      "generated_at": "2027-01-02T02:51:13.090939"
+    },
+    {
+      "english": "We can meet first, then decide.",
+      "korean": "일단 만나고 나서 정하자.",
+      "transliteration": "일단 만나고 나서 정하자.",
+      "category": "Making Plans",
+      "generated_at": "2027-01-02T02:51:13.090940"
     }
   ],
-  "last_updated": "2027-01-01T17:46:49.064378"
+  "last_updated": "2027-01-02T02:51:13.090942"
 }
